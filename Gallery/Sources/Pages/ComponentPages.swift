@@ -287,12 +287,12 @@ struct PickersPage: View {
                     VStack(spacing: Space.medium) {
                         SegmentedControlGlass(selection: .constant(ChartScale.logarithmic), options: [
                             ChoiceOption(ChartScale.linear, title: "Linear"),
-                            ChoiceOption(ChartScale.logarithmic, title: "Logarithmic")
+                            ChoiceOption(ChartScale.logarithmic, title: "Logarithmic"),
                         ])
                         SegmentedControlGlass(selection: .constant(Method.birchall), options: [
                             ChoiceOption(Method.birchall, icon: Image(systemName: "function"), accessibilityLabel: "Birchall"),
                             ChoiceOption(Method.rungeKutta4, icon: Image(systemName: "4.circle"), accessibilityLabel: "Runge-Kutta 4"),
-                            ChoiceOption(Method.rungeKutta45, icon: Image(systemName: "waveform.path"), accessibilityLabel: "Runge-Kutta 45")
+                            ChoiceOption(Method.rungeKutta45, icon: Image(systemName: "waveform.path"), accessibilityLabel: "Runge-Kutta 45"),
                         ])
                     }
                 }
@@ -301,7 +301,7 @@ struct PickersPage: View {
                 RadioList(selection: .constant(Method.birchall), options: [
                     ChoiceOption(Method.birchall, title: "Birchall", detail: Text(verbatim: "exact")),
                     ChoiceOption(Method.rungeKutta4, title: "Runge-Kutta 4", detail: Text(verbatim: "fixed step")),
-                    ChoiceOption(Method.rungeKutta45, title: "Runge-Kutta 45", detail: Text(verbatim: "adaptive"))
+                    ChoiceOption(Method.rungeKutta45, title: "Runge-Kutta 45", detail: Text(verbatim: "adaptive")),
                 ])
             }
             Sample("StepperJump") {
@@ -335,7 +335,7 @@ struct FieldsPage: View {
                         FieldText("Step", text: .constant("0,0001"), suffix: Text(verbatim: "d"), keyboard: .decimal, isMonospaced: true, status: .warning(Text("Small steps take longer.")))
                         FieldText("Tolerance", text: .constant("abc"), isMonospaced: true, status: .error([
                             Text("Must be a number."),
-                            Text("Must be between 1e-14 and 1e-2.")
+                            Text("Must be between 1e-14 and 1e-2."),
                         ]))
                         FieldText("Name", text: .constant(""), status: .error([]))
                     }
@@ -464,13 +464,30 @@ struct OverlaysPage: View {
                 Panel {
                     ZStack {
                         VStack(alignment: .leading, spacing: Space.small) {
-                            ForEach(1...9, id: \.self) { line in
+                            ForEach(1 ... 9, id: \.self) { line in
                                 Text(verbatim: "Line \(line) of a canvas that runs under the bars")
                             }
                         }
                         .frame(maxWidth: .infinity, alignment: .leading)
                         EdgeFade(.top, beyond: 48)
                         EdgeFade(.bottom, beyond: 48)
+                    }
+                    .frame(height: 200)
+                    .clipped()
+                }
+            }
+            Sample("EdgeFade(depth: .deep): content blurs away under a floating button") {
+                Panel {
+                    ZStack(alignment: .bottom) {
+                        VStack(alignment: .leading, spacing: Space.small) {
+                            ForEach(1 ... 9, id: \.self) { line in
+                                Text(verbatim: "Line \(line) of a list that runs under the button")
+                            }
+                        }
+                        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
+                        EdgeFade(.bottom, beyond: 120, depth: .deep)
+                        ButtonPrimary("Play", fillsWidth: true) {}
+                            .padding(Space.medium)
                     }
                     .frame(height: 200)
                     .clipped()
@@ -523,4 +540,3 @@ struct OverlaySample: View {
         .background { Backdrop(.waves()) }
     }
 }
-
