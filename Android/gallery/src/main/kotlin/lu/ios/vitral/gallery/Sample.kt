@@ -19,6 +19,8 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.Layout
 import androidx.compose.ui.layout.layout
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.Dp
@@ -54,6 +56,10 @@ fun GalleryScope.Sample(title: String, content: @Composable ColumnScope.() -> Un
         content = content,
     )
 }
+
+/** Whether the window is as narrow as a phone's. */
+@Composable
+fun isCompact(): Boolean = with(LocalDensity.current) { LocalWindowInfo.current.containerSize.width.toDp() < 600.dp }
 
 /** As many equal columns as fit, each at least [minWidth]. */
 @Composable

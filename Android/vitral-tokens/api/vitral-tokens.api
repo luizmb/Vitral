@@ -1,0 +1,354 @@
+public final class lu/ios/vitral/tokens/Accent {
+	public static final field $stable I
+	public synthetic fun <init> (JJJJILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (JJJJLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getBase-0d7_KjU ()J
+	public final fun getBottom-0d7_KjU ()J
+	public final fun getGlow-0d7_KjU ()J
+	public final fun getTop-0d7_KjU ()J
+}
+
+public final class lu/ios/vitral/tokens/AccentKt {
+	public static final fun getCounterAccents (Llu/ios/vitral/tokens/VitralColors;)Llu/ios/vitral/tokens/Accent;
+	public static final fun getPrimaryAccent (Llu/ios/vitral/tokens/VitralColors;)Llu/ios/vitral/tokens/Accent;
+}
+
+public final class lu/ios/vitral/tokens/CodeRole : java/lang/Enum {
+	public static final field Attribute Llu/ios/vitral/tokens/CodeRole;
+	public static final field Comment Llu/ios/vitral/tokens/CodeRole;
+	public static final field Constant Llu/ios/vitral/tokens/CodeRole;
+	public static final field DocComment Llu/ios/vitral/tokens/CodeRole;
+	public static final field FunctionCall Llu/ios/vitral/tokens/CodeRole;
+	public static final field Keyword Llu/ios/vitral/tokens/CodeRole;
+	public static final field Macro Llu/ios/vitral/tokens/CodeRole;
+	public static final field Mark Llu/ios/vitral/tokens/CodeRole;
+	public static final field Number Llu/ios/vitral/tokens/CodeRole;
+	public static final field OtherDeclaration Llu/ios/vitral/tokens/CodeRole;
+	public static final field Plain Llu/ios/vitral/tokens/CodeRole;
+	public static final field Preprocessor Llu/ios/vitral/tokens/CodeRole;
+	public static final field Regex Llu/ios/vitral/tokens/CodeRole;
+	public static final field String Llu/ios/vitral/tokens/CodeRole;
+	public static final field Type Llu/ios/vitral/tokens/CodeRole;
+	public static final field TypeDeclaration Llu/ios/vitral/tokens/CodeRole;
+	public static final field Variable Llu/ios/vitral/tokens/CodeRole;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Llu/ios/vitral/tokens/CodeRole;
+	public static fun values ()[Llu/ios/vitral/tokens/CodeRole;
+}
+
+public final class lu/ios/vitral/tokens/DialGeometry {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/tokens/DialGeometry;
+	public final fun angleFor (DDD)D
+	public final fun angleOf (DD)D
+	public final fun fractionAt (DDD)D
+	public final fun turn (DD)D
+}
+
+public final class lu/ios/vitral/tokens/NamesKt {
+	public static final fun getStablePalette (Llu/ios/vitral/tokens/VitralColors;)Ljava/util/List;
+	public static final fun initialsOf (Ljava/lang/String;)Ljava/lang/String;
+	public static final fun stableColorFor (Llu/ios/vitral/tokens/VitralColors;Ljava/lang/String;Ljava/util/List;)J
+	public static synthetic fun stableColorFor$default (Llu/ios/vitral/tokens/VitralColors;Ljava/lang/String;Ljava/util/List;ILjava/lang/Object;)J
+}
+
+public final class lu/ios/vitral/tokens/PanelSize {
+	public static final field $stable I
+	public synthetic fun <init> (FFFLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun clamp-5rwHm24 (F)F
+	public final fun component1-D9Ej5fM ()F
+	public final fun component2-D9Ej5fM ()F
+	public final fun component3-D9Ej5fM ()F
+	public final fun copy-2z7ARbQ (FFF)Llu/ios/vitral/tokens/PanelSize;
+	public static synthetic fun copy-2z7ARbQ$default (Llu/ios/vitral/tokens/PanelSize;FFFILjava/lang/Object;)Llu/ios/vitral/tokens/PanelSize;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getIdeal-D9Ej5fM ()F
+	public final fun getMax-D9Ej5fM ()F
+	public final fun getMin-D9Ej5fM ()F
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/tokens/PanelSizes {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/tokens/PanelSizes;
+	public final fun getConsole ()Llu/ios/vitral/tokens/PanelSize;
+	public final fun getInspector ()Llu/ios/vitral/tokens/PanelSize;
+	public final fun getSidebar ()Llu/ios/vitral/tokens/PanelSize;
+}
+
+public final class lu/ios/vitral/tokens/Radii {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/tokens/Radii;
+	public final fun getCard-D9Ej5fM ()F
+	public final fun getExtraSmall-D9Ej5fM ()F
+	public final fun getLarge-D9Ej5fM ()F
+	public final fun getMedium-D9Ej5fM ()F
+	public final fun getSheet-D9Ej5fM ()F
+	public final fun getSmall-D9Ej5fM ()F
+}
+
+public final class lu/ios/vitral/tokens/Sizes {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/tokens/Sizes;
+	public final fun getControlLarge-D9Ej5fM ()F
+	public final fun getControlMedium-D9Ej5fM ()F
+	public final fun getControlSmall-D9Ej5fM ()F
+	public final fun getFloatingPanel-D9Ej5fM ()F
+	public final fun getHairline-D9Ej5fM ()F
+	public final fun getHitTarget-D9Ej5fM ()F
+	public final fun getIcon-D9Ej5fM ()F
+	public final fun getIconTile-D9Ej5fM ()F
+	public final fun getSelectionMark-D9Ej5fM ()F
+	public final fun getSwatch-D9Ej5fM ()F
+	public final fun getWorkspaceContent-D9Ej5fM ()F
+	public final fun getWorkspaceSheets-D9Ej5fM ()F
+}
+
+public final class lu/ios/vitral/tokens/Spacing {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/tokens/Spacing;
+	public final fun getExtraLarge-D9Ej5fM ()F
+	public final fun getExtraSmall-D9Ej5fM ()F
+	public final fun getHairline-D9Ej5fM ()F
+	public final fun getHuge-D9Ej5fM ()F
+	public final fun getLarge-D9Ej5fM ()F
+	public final fun getMedium-D9Ej5fM ()F
+	public final fun getSmall-D9Ej5fM ()F
+}
+
+public final class lu/ios/vitral/tokens/SyntaxTheme {
+	public static final field $stable I
+	public synthetic fun <init> (JLjava/util/Map;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun get-vNxB06k (Llu/ios/vitral/tokens/CodeRole;)J
+	public final fun getBackground-0d7_KjU ()J
+}
+
+public final class lu/ios/vitral/tokens/SyntaxThemes {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/tokens/SyntaxThemes;
+	public final fun getNeon ()Llu/ios/vitral/tokens/SyntaxTheme;
+}
+
+public final class lu/ios/vitral/tokens/TintColors {
+	public static final field $stable I
+	public synthetic fun <init> (JJLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getInk-0d7_KjU ()J
+	public final fun getSurface-0d7_KjU ()J
+}
+
+public final class lu/ios/vitral/tokens/TintPalette {
+	public static final field $stable I
+	public fun <init> (Llu/ios/vitral/tokens/TintColors;Llu/ios/vitral/tokens/TintColors;Llu/ios/vitral/tokens/TintColors;Llu/ios/vitral/tokens/TintColors;Llu/ios/vitral/tokens/TintColors;Llu/ios/vitral/tokens/TintColors;)V
+	public final fun getAll ()Ljava/util/List;
+	public final fun getAmber ()Llu/ios/vitral/tokens/TintColors;
+	public final fun getBlue ()Llu/ios/vitral/tokens/TintColors;
+	public final fun getGreen ()Llu/ios/vitral/tokens/TintColors;
+	public final fun getPink ()Llu/ios/vitral/tokens/TintColors;
+	public final fun getTeal ()Llu/ios/vitral/tokens/TintColors;
+	public final fun getViolet ()Llu/ios/vitral/tokens/TintColors;
+}
+
+public final class lu/ios/vitral/tokens/TrackGeometry {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/tokens/TrackGeometry;
+	public final fun fractionAt (DDDZ)D
+	public final fun positionOf (DDDZ)D
+	public final fun snap (DLjava/util/List;D)D
+	public static synthetic fun snap$default (Llu/ios/vitral/tokens/TrackGeometry;DLjava/util/List;DILjava/lang/Object;)D
+	public final fun travel (DD)D
+}
+
+public final class lu/ios/vitral/tokens/ValueScale {
+	public static final field $stable I
+	public static final field Companion Llu/ios/vitral/tokens/ValueScale$Companion;
+	public fun <init> ()V
+	public fun <init> (Lkotlin/ranges/ClosedFloatingPointRange;Ljava/lang/Double;ILlu/ios/vitral/tokens/ValueScale$Taper;)V
+	public synthetic fun <init> (Lkotlin/ranges/ClosedFloatingPointRange;Ljava/lang/Double;ILlu/ios/vitral/tokens/ValueScale$Taper;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lkotlin/ranges/ClosedFloatingPointRange;
+	public final fun component2 ()Ljava/lang/Double;
+	public final fun component3 ()I
+	public final fun component4 ()Llu/ios/vitral/tokens/ValueScale$Taper;
+	public final fun copy (Lkotlin/ranges/ClosedFloatingPointRange;Ljava/lang/Double;ILlu/ios/vitral/tokens/ValueScale$Taper;)Llu/ios/vitral/tokens/ValueScale;
+	public static synthetic fun copy$default (Llu/ios/vitral/tokens/ValueScale;Lkotlin/ranges/ClosedFloatingPointRange;Ljava/lang/Double;ILlu/ios/vitral/tokens/ValueScale$Taper;ILjava/lang/Object;)Llu/ios/vitral/tokens/ValueScale;
+	public final fun dragged (DDD)D
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun fractionOf (D)D
+	public final fun getPrecision ()I
+	public final fun getRange ()Lkotlin/ranges/ClosedFloatingPointRange;
+	public final fun getStep ()Ljava/lang/Double;
+	public final fun getTaper ()Llu/ios/vitral/tokens/ValueScale$Taper;
+	public fun hashCode ()I
+	public final fun marks (I)Ljava/util/List;
+	public static synthetic fun marks$default (Llu/ios/vitral/tokens/ValueScale;IILjava/lang/Object;)Ljava/util/List;
+	public final fun marksEvery (D)Ljava/util/List;
+	public final fun snap (D)D
+	public final fun stepped (DI)D
+	public fun toString ()Ljava/lang/String;
+	public final fun valueAt (D)D
+}
+
+public final class lu/ios/vitral/tokens/ValueScale$Breakpoint {
+	public static final field $stable I
+	public fun <init> (DD)V
+	public final fun component1 ()D
+	public final fun component2 ()D
+	public final fun copy (DD)Llu/ios/vitral/tokens/ValueScale$Breakpoint;
+	public static synthetic fun copy$default (Llu/ios/vitral/tokens/ValueScale$Breakpoint;DDILjava/lang/Object;)Llu/ios/vitral/tokens/ValueScale$Breakpoint;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getFraction ()D
+	public final fun getValue ()D
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/tokens/ValueScale$Companion {
+	public final fun consoleGain (DDDDI)Llu/ios/vitral/tokens/ValueScale;
+	public static synthetic fun consoleGain$default (Llu/ios/vitral/tokens/ValueScale$Companion;DDDDIILjava/lang/Object;)Llu/ios/vitral/tokens/ValueScale;
+	public final fun decibelsOf (D)D
+	public final fun decimalsOf (D)I
+	public final fun gainOf (D)D
+}
+
+public final class lu/ios/vitral/tokens/ValueScale$Measure : java/lang/Enum {
+	public static final field Decibels Llu/ios/vitral/tokens/ValueScale$Measure;
+	public static final field Value Llu/ios/vitral/tokens/ValueScale$Measure;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Llu/ios/vitral/tokens/ValueScale$Measure;
+	public static fun values ()[Llu/ios/vitral/tokens/ValueScale$Measure;
+}
+
+public abstract interface class lu/ios/vitral/tokens/ValueScale$Taper {
+}
+
+public final class lu/ios/vitral/tokens/ValueScale$Taper$Breakpoints : lu/ios/vitral/tokens/ValueScale$Taper {
+	public static final field $stable I
+	public fun <init> (Ljava/util/List;Llu/ios/vitral/tokens/ValueScale$Measure;)V
+	public synthetic fun <init> (Ljava/util/List;Llu/ios/vitral/tokens/ValueScale$Measure;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun component2 ()Llu/ios/vitral/tokens/ValueScale$Measure;
+	public final fun copy (Ljava/util/List;Llu/ios/vitral/tokens/ValueScale$Measure;)Llu/ios/vitral/tokens/ValueScale$Taper$Breakpoints;
+	public static synthetic fun copy$default (Llu/ios/vitral/tokens/ValueScale$Taper$Breakpoints;Ljava/util/List;Llu/ios/vitral/tokens/ValueScale$Measure;ILjava/lang/Object;)Llu/ios/vitral/tokens/ValueScale$Taper$Breakpoints;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getMeasure ()Llu/ios/vitral/tokens/ValueScale$Measure;
+	public final fun getPoints ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/tokens/ValueScale$Taper$Linear : lu/ios/vitral/tokens/ValueScale$Taper {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/tokens/ValueScale$Taper$Linear;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/tokens/ValueScale$Taper$Logarithmic : lu/ios/vitral/tokens/ValueScale$Taper {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/tokens/ValueScale$Taper$Logarithmic;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/tokens/ValueScale$Taper$Power : lu/ios/vitral/tokens/ValueScale$Taper {
+	public static final field $stable I
+	public fun <init> (D)V
+	public final fun component1 ()D
+	public final fun copy (D)Llu/ios/vitral/tokens/ValueScale$Taper$Power;
+	public static synthetic fun copy$default (Llu/ios/vitral/tokens/ValueScale$Taper$Power;DILjava/lang/Object;)Llu/ios/vitral/tokens/ValueScale$Taper$Power;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getExponent ()D
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/tokens/VitralColors {
+	public static final field $stable I
+	public synthetic fun <init> (JJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJLlu/ios/vitral/tokens/TintPalette;ZLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun copy-q9wyIh8 (JJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJLlu/ios/vitral/tokens/TintPalette;Z)Llu/ios/vitral/tokens/VitralColors;
+	public static synthetic fun copy-q9wyIh8$default (Llu/ios/vitral/tokens/VitralColors;JJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJLlu/ios/vitral/tokens/TintPalette;ZIILjava/lang/Object;)Llu/ios/vitral/tokens/VitralColors;
+	public final fun getAccent-0d7_KjU ()J
+	public final fun getAccentBottom-0d7_KjU ()J
+	public final fun getAccentGlow-0d7_KjU ()J
+	public final fun getAccentTop-0d7_KjU ()J
+	public final fun getBackdrop-0d7_KjU ()J
+	public final fun getChromeHighlight-0d7_KjU ()J
+	public final fun getChromeMid-0d7_KjU ()J
+	public final fun getChromeShadow-0d7_KjU ()J
+	public final fun getCounterAccent-0d7_KjU ()J
+	public final fun getCounterAccentBottom-0d7_KjU ()J
+	public final fun getCounterAccentGlow-0d7_KjU ()J
+	public final fun getCounterAccentTop-0d7_KjU ()J
+	public final fun getDanger-0d7_KjU ()J
+	public final fun getDangerSurface-0d7_KjU ()J
+	public final fun getFixedBlack-0d7_KjU ()J
+	public final fun getFixedCharcoal-0d7_KjU ()J
+	public final fun getFixedCream-0d7_KjU ()J
+	public final fun getFixedGold-0d7_KjU ()J
+	public final fun getFixedSilver-0d7_KjU ()J
+	public final fun getFixedWhite-0d7_KjU ()J
+	public final fun getGridLine-0d7_KjU ()J
+	public final fun getGridLineMajor-0d7_KjU ()J
+	public final fun getHairline-0d7_KjU ()J
+	public final fun getInfo-0d7_KjU ()J
+	public final fun getInfoSurface-0d7_KjU ()J
+	public final fun getInk-0d7_KjU ()J
+	public final fun getInkFaint-0d7_KjU ()J
+	public final fun getInkMuted-0d7_KjU ()J
+	public final fun getListRow-0d7_KjU ()J
+	public final fun getMetalBase-0d7_KjU ()J
+	public final fun getMetalShade-0d7_KjU ()J
+	public final fun getMetalStreak-0d7_KjU ()J
+	public final fun getNeutralSurface-0d7_KjU ()J
+	public final fun getOnAccent-0d7_KjU ()J
+	public final fun getOutline-0d7_KjU ()J
+	public final fun getPaperFleck-0d7_KjU ()J
+	public final fun getPictureDim-0d7_KjU ()J
+	public final fun getScrim-0d7_KjU ()J
+	public final fun getSelectedSurface-0d7_KjU ()J
+	public final fun getSkyHorizon-0d7_KjU ()J
+	public final fun getSkyTop-0d7_KjU ()J
+	public final fun getStar-0d7_KjU ()J
+	public final fun getSuccess-0d7_KjU ()J
+	public final fun getSuccessSurface-0d7_KjU ()J
+	public final fun getTints ()Llu/ios/vitral/tokens/TintPalette;
+	public final fun getVeil-0d7_KjU ()J
+	public final fun getWarning-0d7_KjU ()J
+	public final fun getWarningSurface-0d7_KjU ()J
+	public final fun getWashAmber-0d7_KjU ()J
+	public final fun getWashGreen-0d7_KjU ()J
+	public final fun getWashPink-0d7_KjU ()J
+	public final fun getWashTeal-0d7_KjU ()J
+	public final fun getWashViolet-0d7_KjU ()J
+	public final fun getWoodBase-0d7_KjU ()J
+	public final fun getWoodGrain-0d7_KjU ()J
+	public final fun isDark ()Z
+}
+
+public final class lu/ios/vitral/tokens/VitralColorsKt {
+	public static final fun darkVitralColors ()Llu/ios/vitral/tokens/VitralColors;
+	public static final fun lightVitralColors ()Llu/ios/vitral/tokens/VitralColors;
+}
+
+public final class lu/ios/vitral/tokens/VitralTypography {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;)V
+	public synthetic fun <init> (Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getBody ()Landroidx/compose/ui/text/TextStyle;
+	public final fun getBodyStrong ()Landroidx/compose/ui/text/TextStyle;
+	public final fun getCaption ()Landroidx/compose/ui/text/TextStyle;
+	public final fun getCaptionSmall ()Landroidx/compose/ui/text/TextStyle;
+	public final fun getCode ()Landroidx/compose/ui/text/TextStyle;
+	public final fun getCodeSmall ()Landroidx/compose/ui/text/TextStyle;
+	public final fun getControl ()Landroidx/compose/ui/text/TextStyle;
+	public final fun getControlSmall ()Landroidx/compose/ui/text/TextStyle;
+	public final fun getDetail ()Landroidx/compose/ui/text/TextStyle;
+	public final fun getSectionLabel ()Landroidx/compose/ui/text/TextStyle;
+	public final fun getSubtitle ()Landroidx/compose/ui/text/TextStyle;
+	public final fun getTitle ()Landroidx/compose/ui/text/TextStyle;
+	public final fun getValue ()Landroidx/compose/ui/text/TextStyle;
+}
+

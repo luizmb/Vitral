@@ -70,6 +70,7 @@ android {
         // Compose is only as fast as it will be in a release build, so that's what's measured.
         release {
             isMinifyEnabled = true
+            isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
             signingConfig = signingConfigs.getByName("debug")
         }
@@ -79,6 +80,7 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
     buildFeatures { compose = true }
+    testOptions { unitTests { isIncludeAndroidResources = true } }
     lint {
         warningsAsErrors = true
         disable += setOf("GradleDependency", "AndroidGradlePluginVersion", "NewerVersionAvailable", "OldTargetApi")
@@ -89,4 +91,9 @@ dependencies {
     implementation(project(":vitral"))
     implementation(libs.compose.material3)
     implementation(libs.activity.compose)
+    testImplementation(libs.junit)
+    testImplementation(platform(libs.compose.bom))
+    testImplementation(libs.compose.test.junit4)
+    testImplementation(libs.robolectric)
+    debugImplementation(libs.compose.test.manifest)
 }

@@ -1,0 +1,1365 @@
+public final class lu/ios/vitral/Appearance : java/lang/Enum {
+	public static final field Dark Llu/ios/vitral/Appearance;
+	public static final field Light Llu/ios/vitral/Appearance;
+	public static final field System Llu/ios/vitral/Appearance;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public final fun isDark (Z)Z
+	public static fun valueOf (Ljava/lang/String;)Llu/ios/vitral/Appearance;
+	public static fun values ()[Llu/ios/vitral/Appearance;
+}
+
+public final class lu/ios/vitral/BackdropKt {
+	public static final fun Backdrop (Llu/ios/vitral/BackdropStyle;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V
+}
+
+public abstract interface class lu/ios/vitral/BackdropStyle {
+}
+
+public final class lu/ios/vitral/BackdropStyle$Aurora : lu/ios/vitral/BackdropStyle {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (Ljava/util/List;)V
+	public synthetic fun <init> (Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun copy (Ljava/util/List;)Llu/ios/vitral/BackdropStyle$Aurora;
+	public static synthetic fun copy$default (Llu/ios/vitral/BackdropStyle$Aurora;Ljava/util/List;ILjava/lang/Object;)Llu/ios/vitral/BackdropStyle$Aurora;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getColors ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/BackdropStyle$BrushedMetal : lu/ios/vitral/BackdropStyle {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/BackdropStyle$BrushedMetal;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/BackdropStyle$BusFloor : lu/ios/vitral/BackdropStyle {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (F)V
+	public synthetic fun <init> (FILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()F
+	public final fun copy (F)Llu/ios/vitral/BackdropStyle$BusFloor;
+	public static synthetic fun copy$default (Llu/ios/vitral/BackdropStyle$BusFloor;FILjava/lang/Object;)Llu/ios/vitral/BackdropStyle$BusFloor;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAngle ()F
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/BackdropStyle$Contours : lu/ios/vitral/BackdropStyle {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (Ljava/util/List;)V
+	public synthetic fun <init> (Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun copy (Ljava/util/List;)Llu/ios/vitral/BackdropStyle$Contours;
+	public static synthetic fun copy$default (Llu/ios/vitral/BackdropStyle$Contours;Ljava/util/List;ILjava/lang/Object;)Llu/ios/vitral/BackdropStyle$Contours;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getColors ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/BackdropStyle$Dots : lu/ios/vitral/BackdropStyle {
+	public static final field $stable I
+	public fun <init> ()V
+	public synthetic fun <init> (FILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (FLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-D9Ej5fM ()F
+	public final fun copy-0680j_4 (F)Llu/ios/vitral/BackdropStyle$Dots;
+	public static synthetic fun copy-0680j_4$default (Llu/ios/vitral/BackdropStyle$Dots;FILjava/lang/Object;)Llu/ios/vitral/BackdropStyle$Dots;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getSpacing-D9Ej5fM ()F
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/BackdropStyle$Fractal : lu/ios/vitral/BackdropStyle {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (Ljava/util/List;)V
+	public synthetic fun <init> (Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun copy (Ljava/util/List;)Llu/ios/vitral/BackdropStyle$Fractal;
+	public static synthetic fun copy$default (Llu/ios/vitral/BackdropStyle$Fractal;Ljava/util/List;ILjava/lang/Object;)Llu/ios/vitral/BackdropStyle$Fractal;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getColors ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/BackdropStyle$Glow : lu/ios/vitral/BackdropStyle {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (Ljava/util/List;)V
+	public synthetic fun <init> (Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun copy (Ljava/util/List;)Llu/ios/vitral/BackdropStyle$Glow;
+	public static synthetic fun copy$default (Llu/ios/vitral/BackdropStyle$Glow;Ljava/util/List;ILjava/lang/Object;)Llu/ios/vitral/BackdropStyle$Glow;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getColors ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/BackdropStyle$Grid : lu/ios/vitral/BackdropStyle {
+	public static final field $stable I
+	public fun <init> ()V
+	public synthetic fun <init> (JFFILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (JFFLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-RKDOV3M ()J
+	public final fun component2 ()F
+	public final fun component3-D9Ej5fM ()F
+	public final fun copy-gD4i1fA (JFF)Llu/ios/vitral/BackdropStyle$Grid;
+	public static synthetic fun copy-gD4i1fA$default (Llu/ios/vitral/BackdropStyle$Grid;JFFILjava/lang/Object;)Llu/ios/vitral/BackdropStyle$Grid;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getOrigin-RKDOV3M ()J
+	public final fun getScale ()F
+	public final fun getSpacing-D9Ej5fM ()F
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/BackdropStyle$Guilloche : lu/ios/vitral/BackdropStyle {
+	public static final field $stable I
+	public fun <init> ()V
+	public synthetic fun <init> (JILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (JLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-0d7_KjU ()J
+	public final fun copy-8_81llA (J)Llu/ios/vitral/BackdropStyle$Guilloche;
+	public static synthetic fun copy-8_81llA$default (Llu/ios/vitral/BackdropStyle$Guilloche;JILjava/lang/Object;)Llu/ios/vitral/BackdropStyle$Guilloche;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getColor-0d7_KjU ()J
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/BackdropStyle$Laser : lu/ios/vitral/BackdropStyle {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (Ljava/util/List;)V
+	public synthetic fun <init> (Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun copy (Ljava/util/List;)Llu/ios/vitral/BackdropStyle$Laser;
+	public static synthetic fun copy$default (Llu/ios/vitral/BackdropStyle$Laser;Ljava/util/List;ILjava/lang/Object;)Llu/ios/vitral/BackdropStyle$Laser;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getColors ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/BackdropStyle$Mesh : lu/ios/vitral/BackdropStyle {
+	public static final field $stable I
+	public fun <init> (Ljava/util/List;)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun copy (Ljava/util/List;)Llu/ios/vitral/BackdropStyle$Mesh;
+	public static synthetic fun copy$default (Llu/ios/vitral/BackdropStyle$Mesh;Ljava/util/List;ILjava/lang/Object;)Llu/ios/vitral/BackdropStyle$Mesh;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getColors ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/BackdropStyle$Paper : lu/ios/vitral/BackdropStyle {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/BackdropStyle$Paper;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/BackdropStyle$Picture : lu/ios/vitral/BackdropStyle {
+	public static final field $stable I
+	public fun <init> (Landroidx/compose/ui/graphics/ImageBitmap;Z)V
+	public synthetic fun <init> (Landroidx/compose/ui/graphics/ImageBitmap;ZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Landroidx/compose/ui/graphics/ImageBitmap;
+	public final fun component2 ()Z
+	public final fun copy (Landroidx/compose/ui/graphics/ImageBitmap;Z)Llu/ios/vitral/BackdropStyle$Picture;
+	public static synthetic fun copy$default (Llu/ios/vitral/BackdropStyle$Picture;Landroidx/compose/ui/graphics/ImageBitmap;ZILjava/lang/Object;)Llu/ios/vitral/BackdropStyle$Picture;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getImage ()Landroidx/compose/ui/graphics/ImageBitmap;
+	public final fun getTiled ()Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/BackdropStyle$Plain : lu/ios/vitral/BackdropStyle {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/BackdropStyle$Plain;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/BackdropStyle$Textured : lu/ios/vitral/BackdropStyle {
+	public static final field $stable I
+	public fun <init> (Llu/ios/vitral/Texture;)V
+	public final fun component1 ()Llu/ios/vitral/Texture;
+	public final fun copy (Llu/ios/vitral/Texture;)Llu/ios/vitral/BackdropStyle$Textured;
+	public static synthetic fun copy$default (Llu/ios/vitral/BackdropStyle$Textured;Llu/ios/vitral/Texture;ILjava/lang/Object;)Llu/ios/vitral/BackdropStyle$Textured;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getTexture ()Llu/ios/vitral/Texture;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/BackdropStyle$Waves : lu/ios/vitral/BackdropStyle {
+	public static final field $stable I
+	public fun <init> ()V
+	public synthetic fun <init> (JILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (JLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-0d7_KjU ()J
+	public final fun copy-8_81llA (J)Llu/ios/vitral/BackdropStyle$Waves;
+	public static synthetic fun copy-8_81llA$default (Llu/ios/vitral/BackdropStyle$Waves;JILjava/lang/Object;)Llu/ios/vitral/BackdropStyle$Waves;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getColor-0d7_KjU ()J
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/BackdropStyle$Wood : lu/ios/vitral/BackdropStyle {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/BackdropStyle$Wood;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/BadgesKt {
+	public static final fun Badge-3MZ6nm0 (Landroidx/compose/ui/Modifier;JFZLkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun Monogram-MBs18nI (Ljava/lang/String;Landroidx/compose/ui/Modifier;JFLandroidx/compose/runtime/Composer;II)V
+	public static final fun MonogramStack--jt2gSs (Ljava/util/List;Landroidx/compose/ui/Modifier;IFLandroidx/compose/runtime/Composer;II)V
+	public static final fun Swatch-YJYuY3k (JLandroidx/compose/ui/Modifier;FLkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun SwatchPlaceholder-rAjV9yQ (Landroidx/compose/ui/Modifier;FLandroidx/compose/runtime/Composer;II)V
+	public static final fun SwatchStack-hGBTI10 (Ljava/util/List;Landroidx/compose/ui/Modifier;IFLkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V
+}
+
+public abstract class lu/ios/vitral/BannerStyle {
+	public static final field $stable I
+	public synthetic fun <init> (Ljava/lang/Integer;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+}
+
+public final class lu/ios/vitral/BannerStyle$Custom : lu/ios/vitral/BannerStyle {
+	public static final field $stable I
+	public synthetic fun <init> (JJLjava/lang/Integer;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-0d7_KjU ()J
+	public final fun component2-0d7_KjU ()J
+	public final fun component3 ()Ljava/lang/Integer;
+	public final fun copy-jxsXWHM (JJLjava/lang/Integer;)Llu/ios/vitral/BannerStyle$Custom;
+	public static synthetic fun copy-jxsXWHM$default (Llu/ios/vitral/BannerStyle$Custom;JJLjava/lang/Integer;ILjava/lang/Object;)Llu/ios/vitral/BannerStyle$Custom;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getBackground-0d7_KjU ()J
+	public final fun getForeground-0d7_KjU ()J
+	public final fun getIconRes ()Ljava/lang/Integer;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/BannerStyle$Error : lu/ios/vitral/BannerStyle {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/BannerStyle$Error;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/BannerStyle$Info : lu/ios/vitral/BannerStyle {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/BannerStyle$Info;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/BannerStyle$Neutral : lu/ios/vitral/BannerStyle {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/BannerStyle$Neutral;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/BannerStyle$Success : lu/ios/vitral/BannerStyle {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/BannerStyle$Success;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/BannerStyle$Warning : lu/ios/vitral/BannerStyle {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/BannerStyle$Warning;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/ButtonDefaults {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/ButtonDefaults;
+	public final fun contentColorFor-XeAY9LY (Llu/ios/vitral/Finish;Landroidx/compose/runtime/Composer;I)J
+	public final fun getIconSize-D9Ej5fM ()F
+	public final fun getIconSpacing-D9Ej5fM ()F
+	public final fun primaryFinish (Landroidx/compose/runtime/Composer;I)Llu/ios/vitral/Finish;
+	public final fun secondaryFinish (Landroidx/compose/runtime/Composer;I)Llu/ios/vitral/Finish;
+}
+
+public final class lu/ios/vitral/ButtonSize : java/lang/Enum {
+	public static final field Large Llu/ios/vitral/ButtonSize;
+	public static final field Medium Llu/ios/vitral/ButtonSize;
+	public static final field Small Llu/ios/vitral/ButtonSize;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Llu/ios/vitral/ButtonSize;
+	public static fun values ()[Llu/ios/vitral/ButtonSize;
+}
+
+public final class lu/ios/vitral/ButtonsKt {
+	public static final fun ActionBar (Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun ActionBarButton (Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function2;Landroidx/compose/ui/Modifier;ZZZLandroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun GlassIconButton (Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZZLlu/ios/vitral/Glass;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun GlassPill (Landroidx/compose/ui/Modifier;ZLlu/ios/vitral/Glass;Landroidx/compose/foundation/layout/PaddingValues;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+	public static final fun GlassPill (Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZZLlu/ios/vitral/Glass;Landroidx/compose/foundation/layout/PaddingValues;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+	public static final fun LatchButton-bogVsAg (ZLkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;ZJJLandroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun PrimaryButton-mwpFuRA (Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZZLlu/ios/vitral/ButtonSize;Llu/ios/vitral/Finish;JLandroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+	public static final fun SecondaryButton-Ic2awPA (Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZZZLlu/ios/vitral/ButtonSize;Llu/ios/vitral/Finish;JLandroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class lu/ios/vitral/CardsKt {
+	public static final fun AddCard (Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun GlassCard (Lkotlin/jvm/functions/Function2;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function0;Llu/ios/vitral/Glass;Landroidx/compose/ui/graphics/Shape;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+	public static final fun Stat (Ljava/lang/String;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun Tag (Landroidx/compose/ui/Modifier;Llu/ios/vitral/TagColors;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun TagCloud (Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+	public static final fun ToggleTag (ZLkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;ZLkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class lu/ios/vitral/CarouselMotion : java/lang/Enum {
+	public static final field Flip Llu/ios/vitral/CarouselMotion;
+	public static final field Slide Llu/ios/vitral/CarouselMotion;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Llu/ios/vitral/CarouselMotion;
+	public static fun values ()[Llu/ios/vitral/CarouselMotion;
+}
+
+public final class lu/ios/vitral/CodeBlockKt {
+	public static final fun CodeBlock (Ljava/util/List;Landroidx/compose/ui/Modifier;Llu/ios/vitral/tokens/SyntaxTheme;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/foundation/layout/PaddingValues;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class lu/ios/vitral/CodeSpan {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Llu/ios/vitral/tokens/CodeRole;)V
+	public synthetic fun <init> (Ljava/lang/String;Llu/ios/vitral/tokens/CodeRole;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Llu/ios/vitral/tokens/CodeRole;
+	public final fun copy (Ljava/lang/String;Llu/ios/vitral/tokens/CodeRole;)Llu/ios/vitral/CodeSpan;
+	public static synthetic fun copy$default (Llu/ios/vitral/CodeSpan;Ljava/lang/String;Llu/ios/vitral/tokens/CodeRole;ILjava/lang/Object;)Llu/ios/vitral/CodeSpan;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getRole ()Llu/ios/vitral/tokens/CodeRole;
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/ComposableSingletons$CardsKt {
+	public static final field INSTANCE Llu/ios/vitral/ComposableSingletons$CardsKt;
+	public fun <init> ()V
+	public final fun getLambda$1431415378$vitral ()Lkotlin/jvm/functions/Function2;
+}
+
+public final class lu/ios/vitral/ComposableSingletons$FeedbackKt {
+	public static final field INSTANCE Llu/ios/vitral/ComposableSingletons$FeedbackKt;
+	public fun <init> ()V
+	public final fun getLambda$-1143499751$vitral ()Lkotlin/jvm/functions/Function2;
+	public final fun getLambda$-550015849$vitral ()Lkotlin/jvm/functions/Function2;
+}
+
+public final class lu/ios/vitral/ComposableSingletons$FieldsKt {
+	public static final field INSTANCE Llu/ios/vitral/ComposableSingletons$FieldsKt;
+	public fun <init> ()V
+	public final fun getLambda$-1052038516$vitral ()Lkotlin/jvm/functions/Function2;
+	public final fun getLambda$-1780351510$vitral ()Lkotlin/jvm/functions/Function2;
+}
+
+public final class lu/ios/vitral/ComposableSingletons$PagersKt {
+	public static final field INSTANCE Llu/ios/vitral/ComposableSingletons$PagersKt;
+	public fun <init> ()V
+	public final fun getLambda$-1855617764$vitral ()Lkotlin/jvm/functions/Function2;
+}
+
+public final class lu/ios/vitral/ComposableSingletons$RowsKt {
+	public static final field INSTANCE Llu/ios/vitral/ComposableSingletons$RowsKt;
+	public fun <init> ()V
+	public final fun getLambda$-1060140592$vitral ()Lkotlin/jvm/functions/Function3;
+}
+
+public final class lu/ios/vitral/ConsoleFaderStyle : lu/ios/vitral/FaderStyle {
+	public static final field $stable I
+	public synthetic fun <init> (Ljava/util/List;DLkotlin/jvm/functions/Function1;JJJILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/util/List;DLkotlin/jvm/functions/Function1;JJJLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun Content (Llu/ios/vitral/FaderState;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;I)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun component2 ()D
+	public final fun component3 ()Lkotlin/jvm/functions/Function1;
+	public final fun component4-0d7_KjU ()J
+	public final fun component5-0d7_KjU ()J
+	public final fun component6-0d7_KjU ()J
+	public final fun copy-15-ZiRo (Ljava/util/List;DLkotlin/jvm/functions/Function1;JJJ)Llu/ios/vitral/ConsoleFaderStyle;
+	public static synthetic fun copy-15-ZiRo$default (Llu/ios/vitral/ConsoleFaderStyle;Ljava/util/List;DLkotlin/jvm/functions/Function1;JJJILjava/lang/Object;)Llu/ios/vitral/ConsoleFaderStyle;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getBreadth-D9Ej5fM ()F
+	public final fun getLineColor-0d7_KjU ()J
+	public final fun getScaleColor-0d7_KjU ()J
+	public final fun getSlotColor-0d7_KjU ()J
+	public fun getThumbLength-D9Ej5fM ()F
+	public final fun getTickText ()Lkotlin/jvm/functions/Function1;
+	public final fun getTicks ()Ljava/util/List;
+	public final fun getUnity ()D
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class lu/ios/vitral/ControlEvent {
+}
+
+public final class lu/ios/vitral/ControlEvent$Cancelled : lu/ios/vitral/ControlEvent {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/ControlEvent$Cancelled;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/ControlEvent$Changed : lu/ios/vitral/ControlEvent {
+	public static final field $stable I
+	public fun <init> (D)V
+	public final fun component1 ()D
+	public final fun copy (D)Llu/ios/vitral/ControlEvent$Changed;
+	public static synthetic fun copy$default (Llu/ios/vitral/ControlEvent$Changed;DILjava/lang/Object;)Llu/ios/vitral/ControlEvent$Changed;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()D
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/ControlEvent$Pressed : lu/ios/vitral/ControlEvent {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/ControlEvent$Pressed;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/ControlEvent$Released : lu/ios/vitral/ControlEvent {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/ControlEvent$Released;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/ControlEvent$ResetRequested : lu/ios/vitral/ControlEvent {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/ControlEvent$ResetRequested;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/ControlEvent$Stepped : lu/ios/vitral/ControlEvent {
+	public static final field $stable I
+	public fun <init> (D)V
+	public final fun component1 ()D
+	public final fun copy (D)Llu/ios/vitral/ControlEvent$Stepped;
+	public static synthetic fun copy$default (Llu/ios/vitral/ControlEvent$Stepped;DILjava/lang/Object;)Llu/ios/vitral/ControlEvent$Stepped;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()D
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/ConversationKt {
+	public static final fun MessageBubble (Llu/ios/vitral/MessageSide;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun MessageComposer (Ljava/lang/String;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Ljava/lang/String;Ljava/lang/String;Landroidx/compose/ui/Modifier;ZZLkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class lu/ios/vitral/EdgeFadeDepth : java/lang/Enum {
+	public static final field Deep Llu/ios/vitral/EdgeFadeDepth;
+	public static final field Soft Llu/ios/vitral/EdgeFadeDepth;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Llu/ios/vitral/EdgeFadeDepth;
+	public static fun values ()[Llu/ios/vitral/EdgeFadeDepth;
+}
+
+public final class lu/ios/vitral/FaderDefaults {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/FaderDefaults;
+	public final fun style (Landroidx/compose/runtime/Composer;I)Llu/ios/vitral/FaderStyle;
+}
+
+public final class lu/ios/vitral/FaderDrag : java/lang/Enum {
+	public static final field Absolute Llu/ios/vitral/FaderDrag;
+	public static final field Relative Llu/ios/vitral/FaderDrag;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Llu/ios/vitral/FaderDrag;
+	public static fun values ()[Llu/ios/vitral/FaderDrag;
+}
+
+public final class lu/ios/vitral/FaderKt {
+	public static final fun Fader (DLjava/lang/String;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;ZLlu/ios/vitral/tokens/ValueScale;Landroidx/compose/foundation/gestures/Orientation;Llu/ios/vitral/FaderDrag;Ljava/lang/Double;Ljava/util/List;ZLlu/ios/vitral/FaderLabels;Llu/ios/vitral/FaderStyle;Landroidx/compose/runtime/Composer;III)V
+	public static final fun Fader (DLkotlin/jvm/functions/Function1;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;ZLlu/ios/vitral/tokens/ValueScale;Landroidx/compose/foundation/gestures/Orientation;Llu/ios/vitral/FaderDrag;Ljava/lang/Double;Ljava/util/List;Ljava/lang/Double;Llu/ios/vitral/FaderLabels;Llu/ios/vitral/FaderStyle;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;III)V
+	public static final fun ProvideFaderStyle (Llu/ios/vitral/FaderStyle;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;I)V
+}
+
+public final class lu/ios/vitral/FaderLabels : java/lang/Enum {
+	public static final field Bottom Llu/ios/vitral/FaderLabels;
+	public static final field End Llu/ios/vitral/FaderLabels;
+	public static final field Inside Llu/ios/vitral/FaderLabels;
+	public static final field None Llu/ios/vitral/FaderLabels;
+	public static final field Start Llu/ios/vitral/FaderLabels;
+	public static final field Top Llu/ios/vitral/FaderLabels;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Llu/ios/vitral/FaderLabels;
+	public static fun values ()[Llu/ios/vitral/FaderLabels;
+}
+
+public final class lu/ios/vitral/FaderState {
+	public static final field $stable I
+	public final fun getFraction ()F
+	public final fun getOrientation ()Landroidx/compose/foundation/gestures/Orientation;
+	public final fun getOriginFraction ()F
+	public final fun getScale ()Llu/ios/vitral/tokens/ValueScale;
+	public final fun getValue ()D
+	public final fun getValueText ()Lkotlin/jvm/functions/Function1;
+	public final fun isDragging ()Z
+}
+
+public abstract interface class lu/ios/vitral/FaderStyle {
+	public abstract fun Content (Llu/ios/vitral/FaderState;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;I)V
+	public abstract fun getBreadth-D9Ej5fM ()F
+	public abstract fun getThumbLength-D9Ej5fM ()F
+}
+
+public final class lu/ios/vitral/FaderThumb : java/lang/Enum {
+	public static final field Capsule Llu/ios/vitral/FaderThumb;
+	public static final field None Llu/ios/vitral/FaderThumb;
+	public static final field Round Llu/ios/vitral/FaderThumb;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Llu/ios/vitral/FaderThumb;
+	public static fun values ()[Llu/ios/vitral/FaderThumb;
+}
+
+public final class lu/ios/vitral/FeedbackKt {
+	public static final fun Banner (Llu/ios/vitral/BannerStyle;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun EmptyState (Ljava/lang/String;Landroidx/compose/ui/Modifier;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+	public static final fun ErrorState (Ljava/lang/String;Landroidx/compose/ui/Modifier;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;II)V
+	public static final fun IllustrationImage (Llu/ios/vitral/Illustration;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V
+	public static final fun ProgressPanel (Ljava/lang/String;Landroidx/compose/ui/Modifier;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;II)V
+}
+
+public abstract interface class lu/ios/vitral/FieldStatus {
+	public fun getBannerStyle ()Llu/ios/vitral/BannerStyle;
+	public abstract fun getMessages ()Ljava/util/List;
+}
+
+public final class lu/ios/vitral/FieldStatus$DefaultImpls {
+	public static fun getBannerStyle (Llu/ios/vitral/FieldStatus;)Llu/ios/vitral/BannerStyle;
+}
+
+public final class lu/ios/vitral/FieldStatus$Error : lu/ios/vitral/FieldStatus {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (Ljava/util/List;)V
+	public synthetic fun <init> (Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun copy (Ljava/util/List;)Llu/ios/vitral/FieldStatus$Error;
+	public static synthetic fun copy$default (Llu/ios/vitral/FieldStatus$Error;Ljava/util/List;ILjava/lang/Object;)Llu/ios/vitral/FieldStatus$Error;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getBannerStyle ()Llu/ios/vitral/BannerStyle;
+	public fun getMessages ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/FieldStatus$Normal : lu/ios/vitral/FieldStatus {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/FieldStatus$Normal;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getBannerStyle ()Llu/ios/vitral/BannerStyle;
+	public fun getMessages ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/FieldStatus$Success : lu/ios/vitral/FieldStatus {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (Ljava/util/List;)V
+	public synthetic fun <init> (Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun copy (Ljava/util/List;)Llu/ios/vitral/FieldStatus$Success;
+	public static synthetic fun copy$default (Llu/ios/vitral/FieldStatus$Success;Ljava/util/List;ILjava/lang/Object;)Llu/ios/vitral/FieldStatus$Success;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getBannerStyle ()Llu/ios/vitral/BannerStyle;
+	public fun getMessages ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/FieldStatus$Warning : lu/ios/vitral/FieldStatus {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (Ljava/util/List;)V
+	public synthetic fun <init> (Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun copy (Ljava/util/List;)Llu/ios/vitral/FieldStatus$Warning;
+	public static synthetic fun copy$default (Llu/ios/vitral/FieldStatus$Warning;Ljava/util/List;ILjava/lang/Object;)Llu/ios/vitral/FieldStatus$Warning;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getBannerStyle ()Llu/ios/vitral/BannerStyle;
+	public fun getMessages ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/FieldsKt {
+	public static final fun FieldContainer (Landroidx/compose/ui/Modifier;Llu/ios/vitral/FieldStatus;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun GlassTextField (Ljava/lang/String;Lkotlin/jvm/functions/Function1;Ljava/lang/String;Landroidx/compose/ui/Modifier;ZZLandroidx/compose/ui/text/TextStyle;Llu/ios/vitral/FieldStatus;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;ZILandroidx/compose/foundation/text/KeyboardOptions;Landroidx/compose/foundation/text/KeyboardActions;Landroidx/compose/ui/text/input/VisualTransformation;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;III)V
+	public static final fun PasswordField (Ljava/lang/String;Lkotlin/jvm/functions/Function1;Ljava/lang/String;Landroidx/compose/ui/Modifier;ZLlu/ios/vitral/FieldStatus;Lkotlin/jvm/functions/Function2;Landroidx/compose/foundation/text/KeyboardActions;Landroidx/compose/runtime/Composer;II)V
+	public static final fun SearchField (Ljava/lang/String;Lkotlin/jvm/functions/Function1;Ljava/lang/String;Ljava/lang/String;Landroidx/compose/ui/Modifier;ZLkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class lu/ios/vitral/Finish {
+	public static final field $stable I
+	public static final field Companion Llu/ios/vitral/Finish$Companion;
+	public fun <init> ()V
+	public fun <init> (Llu/ios/vitral/Glass;Llu/ios/vitral/Finish$Fill;FLlu/ios/vitral/Finish$Sheen;)V
+	public synthetic fun <init> (Llu/ios/vitral/Glass;Llu/ios/vitral/Finish$Fill;FLlu/ios/vitral/Finish$Sheen;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Llu/ios/vitral/Glass;
+	public final fun component2 ()Llu/ios/vitral/Finish$Fill;
+	public final fun component3 ()F
+	public final fun component4 ()Llu/ios/vitral/Finish$Sheen;
+	public final fun copy (Llu/ios/vitral/Glass;Llu/ios/vitral/Finish$Fill;FLlu/ios/vitral/Finish$Sheen;)Llu/ios/vitral/Finish;
+	public static synthetic fun copy$default (Llu/ios/vitral/Finish;Llu/ios/vitral/Glass;Llu/ios/vitral/Finish$Fill;FLlu/ios/vitral/Finish$Sheen;ILjava/lang/Object;)Llu/ios/vitral/Finish;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAmount ()F
+	public final fun getFill ()Llu/ios/vitral/Finish$Fill;
+	public final fun getGlass ()Llu/ios/vitral/Glass;
+	public final fun getSheen ()Llu/ios/vitral/Finish$Sheen;
+	public fun hashCode ()I
+	public final fun onGlass (Llu/ios/vitral/Glass;F)Llu/ios/vitral/Finish;
+	public static synthetic fun onGlass$default (Llu/ios/vitral/Finish;Llu/ios/vitral/Glass;FILjava/lang/Object;)Llu/ios/vitral/Finish;
+	public fun toString ()Ljava/lang/String;
+	public final fun withSheen (FFF)Llu/ios/vitral/Finish;
+	public final fun withSheen (Llu/ios/vitral/Finish$Sheen;)Llu/ios/vitral/Finish;
+	public static synthetic fun withSheen$default (Llu/ios/vitral/Finish;FFFILjava/lang/Object;)Llu/ios/vitral/Finish;
+}
+
+public final class lu/ios/vitral/Finish$Companion {
+	public final fun aqua-8_81llA (J)Llu/ios/vitral/Finish;
+	public final fun getChrome ()Llu/ios/vitral/Finish;
+	public final fun glass (Llu/ios/vitral/Glass;)Llu/ios/vitral/Finish;
+	public static synthetic fun glass$default (Llu/ios/vitral/Finish$Companion;Llu/ios/vitral/Glass;ILjava/lang/Object;)Llu/ios/vitral/Finish;
+	public final fun gradient (Ljava/util/List;)Llu/ios/vitral/Finish;
+	public final fun solid-8_81llA (J)Llu/ios/vitral/Finish;
+	public final fun texture (Llu/ios/vitral/Texture;)Llu/ios/vitral/Finish;
+}
+
+public abstract interface class lu/ios/vitral/Finish$Fill {
+}
+
+public final class lu/ios/vitral/Finish$Fill$Chrome : lu/ios/vitral/Finish$Fill {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/Finish$Fill$Chrome;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/Finish$Fill$Gel : lu/ios/vitral/Finish$Fill {
+	public static final field $stable I
+	public synthetic fun <init> (JLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-0d7_KjU ()J
+	public final fun copy-8_81llA (J)Llu/ios/vitral/Finish$Fill$Gel;
+	public static synthetic fun copy-8_81llA$default (Llu/ios/vitral/Finish$Fill$Gel;JILjava/lang/Object;)Llu/ios/vitral/Finish$Fill$Gel;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getColor-0d7_KjU ()J
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/Finish$Fill$Gradient : lu/ios/vitral/Finish$Fill {
+	public static final field $stable I
+	public fun <init> (Ljava/util/List;)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun copy (Ljava/util/List;)Llu/ios/vitral/Finish$Fill$Gradient;
+	public static synthetic fun copy$default (Llu/ios/vitral/Finish$Fill$Gradient;Ljava/util/List;ILjava/lang/Object;)Llu/ios/vitral/Finish$Fill$Gradient;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getColors ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/Finish$Fill$Solid : lu/ios/vitral/Finish$Fill {
+	public static final field $stable I
+	public synthetic fun <init> (JLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-0d7_KjU ()J
+	public final fun copy-8_81llA (J)Llu/ios/vitral/Finish$Fill$Solid;
+	public static synthetic fun copy-8_81llA$default (Llu/ios/vitral/Finish$Fill$Solid;JILjava/lang/Object;)Llu/ios/vitral/Finish$Fill$Solid;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getColor-0d7_KjU ()J
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/Finish$Fill$Textured : lu/ios/vitral/Finish$Fill {
+	public static final field $stable I
+	public fun <init> (Llu/ios/vitral/Texture;)V
+	public final fun component1 ()Llu/ios/vitral/Texture;
+	public final fun copy (Llu/ios/vitral/Texture;)Llu/ios/vitral/Finish$Fill$Textured;
+	public static synthetic fun copy$default (Llu/ios/vitral/Finish$Fill$Textured;Llu/ios/vitral/Texture;ILjava/lang/Object;)Llu/ios/vitral/Finish$Fill$Textured;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getTexture ()Llu/ios/vitral/Texture;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/Finish$Sheen {
+	public static final field $stable I
+	public static final field Companion Llu/ios/vitral/Finish$Sheen$Companion;
+	public fun <init> ()V
+	public fun <init> (FFF)V
+	public synthetic fun <init> (FFFILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()F
+	public final fun component2 ()F
+	public final fun component3 ()F
+	public final fun copy (FFF)Llu/ios/vitral/Finish$Sheen;
+	public static synthetic fun copy$default (Llu/ios/vitral/Finish$Sheen;FFFILjava/lang/Object;)Llu/ios/vitral/Finish$Sheen;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getGloss ()F
+	public final fun getGlow ()F
+	public final fun getRim ()F
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/Finish$Sheen$Companion {
+	public final fun aqua (F)Llu/ios/vitral/Finish$Sheen;
+	public static synthetic fun aqua$default (Llu/ios/vitral/Finish$Sheen$Companion;FILjava/lang/Object;)Llu/ios/vitral/Finish$Sheen;
+	public final fun getNone ()Llu/ios/vitral/Finish$Sheen;
+}
+
+public final class lu/ios/vitral/FormRowsKt {
+	public static final fun ChoiceGrid--b7W0Lw (Ljava/util/List;Ljava/lang/Object;Lkotlin/jvm/functions/Function1;FLkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function4;Landroidx/compose/runtime/Composer;II)V
+	public static final fun DateField (JLkotlin/jvm/functions/Function1;ZLkotlin/jvm/functions/Function1;Ljava/lang/String;Landroidx/compose/ui/Modifier;ZLkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun EntryList (Ljava/util/List;Lkotlin/jvm/functions/Function1;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V
+	public static final fun IconPicker-PfoAEA0 (Ljava/util/List;Ljava/lang/Object;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;FLkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+	public static final fun MenuField (Ljava/util/List;Ljava/lang/Object;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;ZLkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun MenuItem (Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZZLkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun NumberField (Ljava/lang/String;Lkotlin/jvm/functions/Function1;Ljava/lang/String;Landroidx/compose/ui/Modifier;ZLkotlin/jvm/functions/Function2;Landroidx/compose/foundation/text/KeyboardOptions;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;II)V
+	public static final fun StepperField (DLkotlin/jvm/functions/Function1;Lkotlin/ranges/ClosedFloatingPointRange;Ljava/lang/String;Ljava/lang/String;Landroidx/compose/ui/Modifier;ZDLkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun SwatchPicker-au3_HiA (Ljava/util/List;Ljava/lang/Object;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;FLandroidx/compose/runtime/Composer;II)V
+	public static final fun TimeField (ILkotlin/jvm/functions/Function1;ZLkotlin/jvm/functions/Function1;Ljava/lang/String;ZLandroidx/compose/ui/Modifier;ZLkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun ValueField (Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun VitralMenu (ZLkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class lu/ios/vitral/Glass {
+	public static final field $stable I
+	public static final field Companion Llu/ios/vitral/Glass$Companion;
+	public fun <init> ()V
+	public synthetic fun <init> (Llu/ios/vitral/Glass$Variant;JILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Llu/ios/vitral/Glass$Variant;JLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Llu/ios/vitral/Glass$Variant;
+	public final fun component2-0d7_KjU ()J
+	public final fun copy-4WTKRHQ (Llu/ios/vitral/Glass$Variant;J)Llu/ios/vitral/Glass;
+	public static synthetic fun copy-4WTKRHQ$default (Llu/ios/vitral/Glass;Llu/ios/vitral/Glass$Variant;JILjava/lang/Object;)Llu/ios/vitral/Glass;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getTint-0d7_KjU ()J
+	public final fun getVariant ()Llu/ios/vitral/Glass$Variant;
+	public fun hashCode ()I
+	public final fun tinted-8_81llA (J)Llu/ios/vitral/Glass;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/Glass$Companion {
+	public final fun getClear ()Llu/ios/vitral/Glass;
+	public final fun getRegular ()Llu/ios/vitral/Glass;
+	public final fun getSheer ()Llu/ios/vitral/Glass;
+}
+
+public final class lu/ios/vitral/Glass$Variant : java/lang/Enum {
+	public static final field Clear Llu/ios/vitral/Glass$Variant;
+	public static final field Regular Llu/ios/vitral/Glass$Variant;
+	public static final field Sheer Llu/ios/vitral/Glass$Variant;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Llu/ios/vitral/Glass$Variant;
+	public static fun values ()[Llu/ios/vitral/Glass$Variant;
+}
+
+public final class lu/ios/vitral/GlassDefaults {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/GlassDefaults;
+	public final fun active (Landroidx/compose/runtime/Composer;I)Llu/ios/vitral/Glass;
+	public final fun scrim (Landroidx/compose/runtime/Composer;I)Llu/ios/vitral/Glass;
+	public final fun veiled (FLandroidx/compose/runtime/Composer;II)Llu/ios/vitral/Glass;
+}
+
+public final class lu/ios/vitral/GlassEffects : java/lang/Enum {
+	public static final field Blurred Llu/ios/vitral/GlassEffects;
+	public static final field Companion Llu/ios/vitral/GlassEffects$Companion;
+	public static final field Frosted Llu/ios/vitral/GlassEffects;
+	public static final field Refracted Llu/ios/vitral/GlassEffects;
+	public static final field Solid Llu/ios/vitral/GlassEffects;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Llu/ios/vitral/GlassEffects;
+	public static fun values ()[Llu/ios/vitral/GlassEffects;
+}
+
+public final class lu/ios/vitral/GlassEffects$Companion {
+	public final fun getBest ()Llu/ios/vitral/GlassEffects;
+}
+
+public final class lu/ios/vitral/GlassFaderStyle : lu/ios/vitral/FaderStyle {
+	public static final field $stable I
+	public fun <init> ()V
+	public synthetic fun <init> (FLlu/ios/vitral/FaderThumb;Ljava/util/List;ZILjava/lang/Double;Lkotlin/jvm/functions/Function1;JJLlu/ios/vitral/Finish;Llu/ios/vitral/Finish;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (FLlu/ios/vitral/FaderThumb;Ljava/util/List;ZILjava/lang/Double;Lkotlin/jvm/functions/Function1;JJLlu/ios/vitral/Finish;Llu/ios/vitral/Finish;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun Content (Llu/ios/vitral/FaderState;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;I)V
+	public final fun component1-D9Ej5fM ()F
+	public final fun component10 ()Llu/ios/vitral/Finish;
+	public final fun component11 ()Llu/ios/vitral/Finish;
+	public final fun component2 ()Llu/ios/vitral/FaderThumb;
+	public final fun component3 ()Ljava/util/List;
+	public final fun component4 ()Z
+	public final fun component5 ()I
+	public final fun component6 ()Ljava/lang/Double;
+	public final fun component7 ()Lkotlin/jvm/functions/Function1;
+	public final fun component8-0d7_KjU ()J
+	public final fun component9-0d7_KjU ()J
+	public final fun copy-q_sEXLc (FLlu/ios/vitral/FaderThumb;Ljava/util/List;ZILjava/lang/Double;Lkotlin/jvm/functions/Function1;JJLlu/ios/vitral/Finish;Llu/ios/vitral/Finish;)Llu/ios/vitral/GlassFaderStyle;
+	public static synthetic fun copy-q_sEXLc$default (Llu/ios/vitral/GlassFaderStyle;FLlu/ios/vitral/FaderThumb;Ljava/util/List;ZILjava/lang/Double;Lkotlin/jvm/functions/Function1;JJLlu/ios/vitral/Finish;Llu/ios/vitral/Finish;ILjava/lang/Object;)Llu/ios/vitral/GlassFaderStyle;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getBreadth-D9Ej5fM ()F
+	public final fun getFillFinish ()Llu/ios/vitral/Finish;
+	public final fun getGradient ()Ljava/util/List;
+	public final fun getMarkColor-0d7_KjU ()J
+	public final fun getMarks ()I
+	public final fun getNumberColor-0d7_KjU ()J
+	public final fun getNumberInterval ()Ljava/lang/Double;
+	public final fun getNumberText ()Lkotlin/jvm/functions/Function1;
+	public final fun getShowsFill ()Z
+	public final fun getThumb ()Llu/ios/vitral/FaderThumb;
+	public final fun getThumbFinish ()Llu/ios/vitral/Finish;
+	public fun getThumbLength-D9Ej5fM ()F
+	public final fun getTrackThickness-D9Ej5fM ()F
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/GlassKnobStyle : lu/ios/vitral/KnobStyle {
+	public static final field $stable I
+	public fun <init> ()V
+	public synthetic fun <init> (Llu/ios/vitral/KnobFace;FILlu/ios/vitral/KnobNumbers;ILjava/lang/Double;Lkotlin/jvm/functions/Function1;Llu/ios/vitral/KnobPointer;ZZJJJJILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Llu/ios/vitral/KnobFace;FILlu/ios/vitral/KnobNumbers;ILjava/lang/Double;Lkotlin/jvm/functions/Function1;Llu/ios/vitral/KnobPointer;ZZJJJJLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun Content (Llu/ios/vitral/KnobState;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;I)V
+	public final fun component1 ()Llu/ios/vitral/KnobFace;
+	public final fun component10 ()Z
+	public final fun component11-0d7_KjU ()J
+	public final fun component12-0d7_KjU ()J
+	public final fun component13-0d7_KjU ()J
+	public final fun component14-0d7_KjU ()J
+	public final fun component2 ()F
+	public final fun component3 ()I
+	public final fun component4 ()Llu/ios/vitral/KnobNumbers;
+	public final fun component5 ()I
+	public final fun component6 ()Ljava/lang/Double;
+	public final fun component7 ()Lkotlin/jvm/functions/Function1;
+	public final fun component8 ()Llu/ios/vitral/KnobPointer;
+	public final fun component9 ()Z
+	public final fun copy-8oYH2HU (Llu/ios/vitral/KnobFace;FILlu/ios/vitral/KnobNumbers;ILjava/lang/Double;Lkotlin/jvm/functions/Function1;Llu/ios/vitral/KnobPointer;ZZJJJJ)Llu/ios/vitral/GlassKnobStyle;
+	public static synthetic fun copy-8oYH2HU$default (Llu/ios/vitral/GlassKnobStyle;Llu/ios/vitral/KnobFace;FILlu/ios/vitral/KnobNumbers;ILjava/lang/Double;Lkotlin/jvm/functions/Function1;Llu/ios/vitral/KnobPointer;ZZJJJJILjava/lang/Object;)Llu/ios/vitral/GlassKnobStyle;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getFace ()Llu/ios/vitral/KnobFace;
+	public final fun getFaceSize ()F
+	public final fun getMarkColor-0d7_KjU ()J
+	public final fun getMarks ()I
+	public final fun getNumberColor-0d7_KjU ()J
+	public final fun getNumberCount ()I
+	public final fun getNumberInterval ()Ljava/lang/Double;
+	public final fun getNumberText ()Lkotlin/jvm/functions/Function1;
+	public final fun getNumbers ()Llu/ios/vitral/KnobNumbers;
+	public final fun getPointer ()Llu/ios/vitral/KnobPointer;
+	public final fun getPointerColor-0d7_KjU ()J
+	public final fun getShowsArc ()Z
+	public final fun getShowsValue ()Z
+	public final fun getValueColor-0d7_KjU ()J
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/GlassKt {
+	public static final fun finish (Landroidx/compose/ui/Modifier;Llu/ios/vitral/Finish;Landroidx/compose/ui/graphics/Shape;Z)Landroidx/compose/ui/Modifier;
+	public static synthetic fun finish$default (Landroidx/compose/ui/Modifier;Llu/ios/vitral/Finish;Landroidx/compose/ui/graphics/Shape;ZILjava/lang/Object;)Landroidx/compose/ui/Modifier;
+	public static final fun glass (Landroidx/compose/ui/Modifier;Llu/ios/vitral/Glass;Landroidx/compose/ui/graphics/Shape;Z)Landroidx/compose/ui/Modifier;
+	public static synthetic fun glass$default (Landroidx/compose/ui/Modifier;Llu/ios/vitral/Glass;Landroidx/compose/ui/graphics/Shape;ZILjava/lang/Object;)Landroidx/compose/ui/Modifier;
+}
+
+public final class lu/ios/vitral/GlassSceneKt {
+	public static final fun GlassScene (Lkotlin/jvm/functions/Function3;Landroidx/compose/ui/Modifier;Llu/ios/vitral/GlassSceneState;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+	public static final fun ProvideGlassScene (Llu/ios/vitral/GlassSceneState;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;I)V
+	public static final fun glassSource (Landroidx/compose/ui/Modifier;Llu/ios/vitral/GlassSceneState;)Landroidx/compose/ui/Modifier;
+	public static final fun rememberGlassSceneState (Landroidx/compose/runtime/Composer;I)Llu/ios/vitral/GlassSceneState;
+}
+
+public final class lu/ios/vitral/GlassSceneState {
+	public static final field $stable I
+}
+
+public final class lu/ios/vitral/Illustration : java/lang/Enum {
+	public static final field Empty Llu/ios/vitral/Illustration;
+	public static final field Error Llu/ios/vitral/Illustration;
+	public static final field NoResults Llu/ios/vitral/Illustration;
+	public static final field Offline Llu/ios/vitral/Illustration;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Llu/ios/vitral/Illustration;
+	public static fun values ()[Llu/ios/vitral/Illustration;
+}
+
+public final class lu/ios/vitral/KnobDefaults {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/KnobDefaults;
+	public final fun style (Landroidx/compose/runtime/Composer;I)Llu/ios/vitral/KnobStyle;
+}
+
+public abstract interface class lu/ios/vitral/KnobDrag {
+}
+
+public final class lu/ios/vitral/KnobDrag$Circular : lu/ios/vitral/KnobDrag {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/KnobDrag$Circular;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/KnobDrag$Vertical : lu/ios/vitral/KnobDrag {
+	public static final field $stable I
+	public fun <init> ()V
+	public synthetic fun <init> (FILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (FLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-D9Ej5fM ()F
+	public final fun copy-0680j_4 (F)Llu/ios/vitral/KnobDrag$Vertical;
+	public static synthetic fun copy-0680j_4$default (Llu/ios/vitral/KnobDrag$Vertical;FILjava/lang/Object;)Llu/ios/vitral/KnobDrag$Vertical;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getTravel-D9Ej5fM ()F
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class lu/ios/vitral/KnobFace {
+}
+
+public final class lu/ios/vitral/KnobFace$Chrome : lu/ios/vitral/KnobFace {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/KnobFace$Chrome;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/KnobFace$Glass : lu/ios/vitral/KnobFace {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/KnobFace$Glass;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/KnobFace$Solid : lu/ios/vitral/KnobFace {
+	public static final field $stable I
+	public synthetic fun <init> (JLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-0d7_KjU ()J
+	public final fun copy-8_81llA (J)Llu/ios/vitral/KnobFace$Solid;
+	public static synthetic fun copy-8_81llA$default (Llu/ios/vitral/KnobFace$Solid;JILjava/lang/Object;)Llu/ios/vitral/KnobFace$Solid;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getColor-0d7_KjU ()J
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/KnobFace$Textured : lu/ios/vitral/KnobFace {
+	public static final field $stable I
+	public fun <init> (Llu/ios/vitral/Texture;)V
+	public final fun component1 ()Llu/ios/vitral/Texture;
+	public final fun copy (Llu/ios/vitral/Texture;)Llu/ios/vitral/KnobFace$Textured;
+	public static synthetic fun copy$default (Llu/ios/vitral/KnobFace$Textured;Llu/ios/vitral/Texture;ILjava/lang/Object;)Llu/ios/vitral/KnobFace$Textured;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getTexture ()Llu/ios/vitral/Texture;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/KnobKt {
+	public static final fun JogDial (FLkotlin/jvm/functions/Function1;Ljava/lang/String;Landroidx/compose/ui/Modifier;ZILkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;II)V
+	public static final fun Knob (DLjava/lang/String;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;ZLlu/ios/vitral/tokens/ValueScale;Llu/ios/vitral/KnobDrag;FFLjava/util/List;ZLlu/ios/vitral/KnobStyle;Landroidx/compose/runtime/Composer;III)V
+	public static final fun Knob (DLkotlin/jvm/functions/Function1;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;ZLlu/ios/vitral/tokens/ValueScale;Llu/ios/vitral/KnobDrag;FFLjava/util/List;Ljava/lang/Double;Llu/ios/vitral/KnobStyle;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;III)V
+	public static final fun ProvideKnobStyle (Llu/ios/vitral/KnobStyle;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;I)V
+}
+
+public final class lu/ios/vitral/KnobNumbers : java/lang/Enum {
+	public static final field Inside Llu/ios/vitral/KnobNumbers;
+	public static final field None Llu/ios/vitral/KnobNumbers;
+	public static final field Outside Llu/ios/vitral/KnobNumbers;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Llu/ios/vitral/KnobNumbers;
+	public static fun values ()[Llu/ios/vitral/KnobNumbers;
+}
+
+public final class lu/ios/vitral/KnobPointer : java/lang/Enum {
+	public static final field ChromeDimple Llu/ios/vitral/KnobPointer;
+	public static final field ChromeStud Llu/ios/vitral/KnobPointer;
+	public static final field Dot Llu/ios/vitral/KnobPointer;
+	public static final field Handle Llu/ios/vitral/KnobPointer;
+	public static final field Line Llu/ios/vitral/KnobPointer;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Llu/ios/vitral/KnobPointer;
+	public static fun values ()[Llu/ios/vitral/KnobPointer;
+}
+
+public final class lu/ios/vitral/KnobState {
+	public static final field $stable I
+	public final fun angleOf (D)F
+	public final fun getAngle ()F
+	public final fun getEndAngle ()F
+	public final fun getFraction ()F
+	public final fun getScale ()Llu/ios/vitral/tokens/ValueScale;
+	public final fun getStartAngle ()F
+	public final fun getValue ()D
+	public final fun getValueText ()Lkotlin/jvm/functions/Function1;
+	public final fun isDragging ()Z
+}
+
+public abstract interface class lu/ios/vitral/KnobStyle {
+	public abstract fun Content (Llu/ios/vitral/KnobState;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;I)V
+}
+
+public final class lu/ios/vitral/MessageSide : java/lang/Enum {
+	public static final field Mine Llu/ios/vitral/MessageSide;
+	public static final field Theirs Llu/ios/vitral/MessageSide;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Llu/ios/vitral/MessageSide;
+	public static fun values ()[Llu/ios/vitral/MessageSide;
+}
+
+public final class lu/ios/vitral/Obscuring {
+	public static final field $stable I
+	public static final field Companion Llu/ios/vitral/Obscuring$Companion;
+	public fun <init> ()V
+	public synthetic fun <init> (FFILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (FFLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-D9Ej5fM ()F
+	public final fun component2 ()F
+	public final fun copy-D5KLDUw (FF)Llu/ios/vitral/Obscuring;
+	public static synthetic fun copy-D5KLDUw$default (Llu/ios/vitral/Obscuring;FFILjava/lang/Object;)Llu/ios/vitral/Obscuring;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getBlur-D9Ej5fM ()F
+	public final fun getDim ()F
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/Obscuring$Companion {
+	public final fun getDark ()Llu/ios/vitral/Obscuring;
+	public final fun getNone ()Llu/ios/vitral/Obscuring;
+	public final fun getSoft ()Llu/ios/vitral/Obscuring;
+	public final fun getStrong ()Llu/ios/vitral/Obscuring;
+}
+
+public final class lu/ios/vitral/OverlaysKt {
+	public static final fun AdaptiveSheet (Lkotlin/jvm/functions/Function0;ZLandroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+	public static final fun GlassOverlay (ZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function3;Landroidx/compose/ui/Modifier;Landroidx/compose/ui/Alignment;Llu/ios/vitral/Glass;Llu/ios/vitral/Obscuring;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class lu/ios/vitral/PagersKt {
+	public static final fun AddIconTile (Lkotlin/jvm/functions/Function0;Ljava/lang/String;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun Carousel-hGBTI10 (Landroidx/compose/foundation/pager/PagerState;Landroidx/compose/ui/Modifier;Llu/ios/vitral/CarouselMotion;FLkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+	public static final fun IconGroup-6qCrX9Q (Lkotlin/jvm/functions/Function1;Landroidx/compose/foundation/pager/PagerState;Landroidx/compose/ui/Modifier;IIFLlu/ios/vitral/Glass;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V
+	public static final fun IconTile (Lkotlin/jvm/functions/Function0;Ljava/lang/String;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function0;Ljava/lang/String;Ljava/lang/Boolean;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun PageIndicator (IILkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V
+	public static final fun PageIndicator (Landroidx/compose/foundation/pager/PagerState;Lkotlin/jvm/functions/Function2;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V
+	public static final fun SegmentedPager (Ljava/util/List;Landroidx/compose/foundation/pager/PagerState;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+	public static final fun iconPage (Ljava/util/List;III)Ljava/util/List;
+	public static synthetic fun iconPage$default (Ljava/util/List;IIIILjava/lang/Object;)Ljava/util/List;
+	public static final fun iconPageCount (III)I
+	public static synthetic fun iconPageCount$default (IIIILjava/lang/Object;)I
+}
+
+public final class lu/ios/vitral/PanelSide : java/lang/Enum {
+	public static final field Bottom Llu/ios/vitral/PanelSide;
+	public static final field End Llu/ios/vitral/PanelSide;
+	public static final field Start Llu/ios/vitral/PanelSide;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Llu/ios/vitral/PanelSide;
+	public static fun values ()[Llu/ios/vitral/PanelSide;
+}
+
+public final class lu/ios/vitral/PanelTransition : java/lang/Enum {
+	public static final field Fade Llu/ios/vitral/PanelTransition;
+	public static final field Slide Llu/ios/vitral/PanelTransition;
+	public static final field SlideAndFade Llu/ios/vitral/PanelTransition;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Llu/ios/vitral/PanelTransition;
+	public static fun values ()[Llu/ios/vitral/PanelTransition;
+}
+
+public final class lu/ios/vitral/PanelsKt {
+	public static final fun GlassPanel (Landroidx/compose/ui/Modifier;Llu/ios/vitral/Glass;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/foundation/layout/PaddingValues;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+	public static final fun Hairline-FNF3uiM (Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/gestures/Orientation;JLandroidx/compose/runtime/Composer;II)V
+	public static final fun LabelledGroup (Ljava/lang/String;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+	public static final fun Page (Landroidx/compose/ui/Modifier;Llu/ios/vitral/BackdropStyle;Landroidx/compose/foundation/ScrollState;Landroidx/compose/foundation/layout/PaddingValues;Landroidx/compose/foundation/layout/WindowInsets;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+	public static final fun PanelList (Landroidx/compose/ui/Modifier;Llu/ios/vitral/Glass;Landroidx/compose/ui/graphics/Shape;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun SectionLabel (Ljava/lang/String;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V
+	public static final fun edgeFade-ghNngFA (Landroidx/compose/ui/Modifier;FFLlu/ios/vitral/EdgeFadeDepth;)Landroidx/compose/ui/Modifier;
+	public static synthetic fun edgeFade-ghNngFA$default (Landroidx/compose/ui/Modifier;FFLlu/ios/vitral/EdgeFadeDepth;ILjava/lang/Object;)Landroidx/compose/ui/Modifier;
+}
+
+public final class lu/ios/vitral/ReorderState {
+	public static final field $stable I
+	public final fun getDraggedKey ()Ljava/lang/Object;
+}
+
+public final class lu/ios/vitral/RowAction {
+	public static final field $stable I
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Integer;ZJLkotlin/jvm/functions/Function0;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Integer;ZJLkotlin/jvm/functions/Function0;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getColor-0d7_KjU ()J
+	public final fun getDestructive ()Z
+	public final fun getIcon ()Ljava/lang/Integer;
+	public final fun getOnClick ()Lkotlin/jvm/functions/Function0;
+	public final fun getText ()Ljava/lang/String;
+}
+
+public abstract interface class lu/ios/vitral/RowState {
+}
+
+public final class lu/ios/vitral/RowState$Dimmed : lu/ios/vitral/RowState {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/RowState$Dimmed;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/RowState$Highlighted : lu/ios/vitral/RowState {
+	public static final field $stable I
+	public fun <init> ()V
+	public synthetic fun <init> (JILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (JLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-0d7_KjU ()J
+	public final fun copy-8_81llA (J)Llu/ios/vitral/RowState$Highlighted;
+	public static synthetic fun copy-8_81llA$default (Llu/ios/vitral/RowState$Highlighted;JILjava/lang/Object;)Llu/ios/vitral/RowState$Highlighted;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getColor-0d7_KjU ()J
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/RowState$Normal : lu/ios/vitral/RowState {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/RowState$Normal;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/RowState$Selected : lu/ios/vitral/RowState {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/RowState$Selected;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class lu/ios/vitral/RowsKt {
+	public static final fun GlassList (Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/lazy/LazyListState;Landroidx/compose/foundation/layout/PaddingValues;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V
+	public static final fun ListRow (Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;ZLlu/ios/vitral/RowState;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;III)V
+	public static final fun SwipeActions (Ljava/util/List;Landroidx/compose/ui/Modifier;ZLkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun glassSection (Landroidx/compose/foundation/lazy/LazyListScope;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Landroidx/compose/foundation/layout/PaddingValues;Lkotlin/jvm/functions/Function2;)V
+	public static final fun glassSection (Landroidx/compose/foundation/lazy/LazyListScope;Ljava/util/List;Lkotlin/jvm/functions/Function1;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Landroidx/compose/foundation/layout/PaddingValues;Lkotlin/jvm/functions/Function4;)V
+	public static synthetic fun glassSection$default (Landroidx/compose/foundation/lazy/LazyListScope;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Landroidx/compose/foundation/layout/PaddingValues;Lkotlin/jvm/functions/Function2;ILjava/lang/Object;)V
+	public static synthetic fun glassSection$default (Landroidx/compose/foundation/lazy/LazyListScope;Ljava/util/List;Lkotlin/jvm/functions/Function1;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Landroidx/compose/foundation/layout/PaddingValues;Lkotlin/jvm/functions/Function4;ILjava/lang/Object;)V
+	public static final fun rememberReorderState (Landroidx/compose/foundation/lazy/LazyListState;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;I)Llu/ios/vitral/ReorderState;
+	public static final fun reorderable (Landroidx/compose/ui/Modifier;Llu/ios/vitral/ReorderState;Ljava/lang/Object;)Landroidx/compose/ui/Modifier;
+}
+
+public final class lu/ios/vitral/SelectionKt {
+	public static final fun AppearancePicker (Llu/ios/vitral/Appearance;Lkotlin/jvm/functions/Function1;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V
+	public static final fun CheckboxRow (ZLkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun JumpStepper (ILkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;ZIILkotlin/ranges/IntRange;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V
+	public static final fun RadioGroup (Ljava/util/List;Ljava/lang/Object;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;ZLkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+	public static final fun SegmentedControl (Ljava/util/List;Ljava/lang/Object;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;ZLkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+	public static final fun SelectionMark (ZLandroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/runtime/Composer;II)V
+	public static final fun SwitchRow (ZLkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;ZLkotlin/jvm/functions/Function2;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class lu/ios/vitral/TagColors {
+	public static final field $stable I
+	public synthetic fun <init> (JJLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getContainer-0d7_KjU ()J
+	public final fun getContent-0d7_KjU ()J
+}
+
+public final class lu/ios/vitral/TagDefaults {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/TagDefaults;
+	public final fun filled-Iv8Zu3U (JLandroidx/compose/runtime/Composer;II)Llu/ios/vitral/TagColors;
+	public final fun plain (Landroidx/compose/runtime/Composer;I)Llu/ios/vitral/TagColors;
+	public final fun tint (Llu/ios/vitral/tokens/TintColors;)Llu/ios/vitral/TagColors;
+	public final fun tinted-8_81llA (J)Llu/ios/vitral/TagColors;
+}
+
+public final class lu/ios/vitral/Texture : java/lang/Enum {
+	public static final field Concrete Llu/ios/vitral/Texture;
+	public static final field Corduroy Llu/ios/vitral/Texture;
+	public static final field Cotton Llu/ios/vitral/Texture;
+	public static final field Denim Llu/ios/vitral/Texture;
+	public static final field Granite Llu/ios/vitral/Texture;
+	public static final field Herringbone Llu/ios/vitral/Texture;
+	public static final field Hinoki Llu/ios/vitral/Texture;
+	public static final field LacqueredCherry Llu/ios/vitral/Texture;
+	public static final field Leather Llu/ios/vitral/Texture;
+	public static final field LeatherRed Llu/ios/vitral/Texture;
+	public static final field LeatherWhite Llu/ios/vitral/Texture;
+	public static final field Linen Llu/ios/vitral/Texture;
+	public static final field Marble Llu/ios/vitral/Texture;
+	public static final field MarbleMosaic Llu/ios/vitral/Texture;
+	public static final field MarbleTiles Llu/ios/vitral/Texture;
+	public static final field MetalPlate Llu/ios/vitral/Texture;
+	public static final field Oak Llu/ios/vitral/Texture;
+	public static final field Planks Llu/ios/vitral/Texture;
+	public static final field Rosewood Llu/ios/vitral/Texture;
+	public static final field Sandstone Llu/ios/vitral/Texture;
+	public static final field Slate Llu/ios/vitral/Texture;
+	public static final field SlatePatterned Llu/ios/vitral/Texture;
+	public static final field Teak Llu/ios/vitral/Texture;
+	public static final field Terrazzo Llu/ios/vitral/Texture;
+	public static final field Velvet Llu/ios/vitral/Texture;
+	public static final field Walnut Llu/ios/vitral/Texture;
+	public static final field Wood Llu/ios/vitral/Texture;
+	public static final field WoodPale Llu/ios/vitral/Texture;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public final fun getFamily ()Llu/ios/vitral/Texture$Family;
+	public final fun getFollowsAppearance ()Z
+	public static fun valueOf (Ljava/lang/String;)Llu/ios/vitral/Texture;
+	public static fun values ()[Llu/ios/vitral/Texture;
+}
+
+public final class lu/ios/vitral/Texture$Family : java/lang/Enum {
+	public static final field Fabrics Llu/ios/vitral/Texture$Family;
+	public static final field Metals Llu/ios/vitral/Texture$Family;
+	public static final field Stones Llu/ios/vitral/Texture$Family;
+	public static final field Woods Llu/ios/vitral/Texture$Family;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Llu/ios/vitral/Texture$Family;
+	public static fun values ()[Llu/ios/vitral/Texture$Family;
+}
+
+public final class lu/ios/vitral/VitralIcons {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/VitralIcons;
+	public final fun getAdd ()I
+	public final fun getAppearanceDark ()I
+	public final fun getAppearanceLight ()I
+	public final fun getAppearanceSystem ()I
+	public final fun getCheckmark ()I
+	public final fun getChevronBack ()I
+	public final fun getChevronBackDouble ()I
+	public final fun getChevronForward ()I
+	public final fun getChevronForwardDouble ()I
+	public final fun getClear ()I
+	public final fun getClose ()I
+	public final fun getError ()I
+	public final fun getInfo ()I
+	public final fun getLock ()I
+	public final fun getPanelBottom ()I
+	public final fun getPanelLeading ()I
+	public final fun getPanelTrailing ()I
+	public final fun getPlay ()I
+	public final fun getRetry ()I
+	public final fun getSearch ()I
+	public final fun getSuccess ()I
+	public final fun getWarning ()I
+}
+
+public final class lu/ios/vitral/VitralShapes {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (Landroidx/compose/foundation/shape/CornerBasedShape;Landroidx/compose/foundation/shape/CornerBasedShape;Landroidx/compose/foundation/shape/CornerBasedShape;Landroidx/compose/foundation/shape/CornerBasedShape;Landroidx/compose/foundation/shape/CornerBasedShape;Landroidx/compose/foundation/shape/CornerBasedShape;)V
+	public synthetic fun <init> (Landroidx/compose/foundation/shape/CornerBasedShape;Landroidx/compose/foundation/shape/CornerBasedShape;Landroidx/compose/foundation/shape/CornerBasedShape;Landroidx/compose/foundation/shape/CornerBasedShape;Landroidx/compose/foundation/shape/CornerBasedShape;Landroidx/compose/foundation/shape/CornerBasedShape;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getCard ()Landroidx/compose/foundation/shape/CornerBasedShape;
+	public final fun getExtraSmall ()Landroidx/compose/foundation/shape/CornerBasedShape;
+	public final fun getLarge ()Landroidx/compose/foundation/shape/CornerBasedShape;
+	public final fun getMedium ()Landroidx/compose/foundation/shape/CornerBasedShape;
+	public final fun getSheet ()Landroidx/compose/foundation/shape/CornerBasedShape;
+	public final fun getSmall ()Landroidx/compose/foundation/shape/CornerBasedShape;
+}
+
+public final class lu/ios/vitral/VitralTheme {
+	public static final field $stable I
+	public static final field INSTANCE Llu/ios/vitral/VitralTheme;
+	public final fun getAccent (Landroidx/compose/runtime/Composer;I)Llu/ios/vitral/tokens/Accent;
+	public final fun getColors (Landroidx/compose/runtime/Composer;I)Llu/ios/vitral/tokens/VitralColors;
+	public final fun getControlFinish (Landroidx/compose/runtime/Composer;I)Llu/ios/vitral/Finish;
+	public final fun getGlassEffects (Landroidx/compose/runtime/Composer;I)Llu/ios/vitral/GlassEffects;
+	public final fun getShapes (Landroidx/compose/runtime/Composer;I)Llu/ios/vitral/VitralShapes;
+	public final fun getSurfaceGlass (Landroidx/compose/runtime/Composer;I)Llu/ios/vitral/Glass;
+	public final fun getTypography (Landroidx/compose/runtime/Composer;I)Llu/ios/vitral/tokens/VitralTypography;
+}
+
+public final class lu/ios/vitral/VitralThemeKt {
+	public static final fun ProvideAccent (Llu/ios/vitral/tokens/Accent;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;I)V
+	public static final fun ProvideControlFinish (Llu/ios/vitral/Finish;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;I)V
+	public static final fun ProvideSurfaceGlass (Llu/ios/vitral/Glass;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;I)V
+	public static final fun VitralTheme (ZLlu/ios/vitral/tokens/VitralColors;Llu/ios/vitral/tokens/VitralTypography;Llu/ios/vitral/VitralShapes;Llu/ios/vitral/tokens/Accent;Llu/ios/vitral/Glass;Llu/ios/vitral/Finish;Llu/ios/vitral/GlassEffects;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class lu/ios/vitral/WorkspaceKt {
+	public static final fun PanelToggle (Llu/ios/vitral/PanelSide;ZLkotlin/jvm/functions/Function1;Ljava/lang/String;Landroidx/compose/ui/Modifier;ZLandroidx/compose/runtime/Composer;II)V
+	public static final fun Workspace (Ljava/lang/String;Landroidx/compose/ui/Modifier;Llu/ios/vitral/WorkspaceMode;ZLlu/ios/vitral/WorkspacePanel;Llu/ios/vitral/WorkspacePanel;Llu/ios/vitral/WorkspacePanel;Llu/ios/vitral/PanelTransition;Landroidx/compose/animation/core/AnimationSpec;Landroidx/compose/foundation/layout/WindowInsets;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V
+}
+
+public final class lu/ios/vitral/WorkspaceMode : java/lang/Enum {
+	public static final field Companion Llu/ios/vitral/WorkspaceMode$Companion;
+	public static final field Docked Llu/ios/vitral/WorkspaceMode;
+	public static final field Floating Llu/ios/vitral/WorkspaceMode;
+	public static final field Sheet Llu/ios/vitral/WorkspaceMode;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Llu/ios/vitral/WorkspaceMode;
+	public static fun values ()[Llu/ios/vitral/WorkspaceMode;
+}
+
+public final class lu/ios/vitral/WorkspaceMode$Companion {
+	public final fun fitting-D5KLDUw (FLjava/util/List;)Llu/ios/vitral/WorkspaceMode;
+}
+
+public final class lu/ios/vitral/WorkspacePanel {
+	public static final field $stable I
+	public synthetic fun <init> (ZLkotlin/jvm/functions/Function1;Llu/ios/vitral/tokens/PanelSize;FLkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function3;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (ZLkotlin/jvm/functions/Function1;Llu/ios/vitral/tokens/PanelSize;FLkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getContent ()Lkotlin/jvm/functions/Function3;
+	public final fun getLimits ()Llu/ios/vitral/tokens/PanelSize;
+	public final fun getOnSizeChange ()Lkotlin/jvm/functions/Function1;
+	public final fun getOnVisibleChange ()Lkotlin/jvm/functions/Function1;
+	public final fun getSize-D9Ej5fM ()F
+	public final fun getVisible ()Z
+}
+
+public abstract interface class lu/ios/vitral/WorkspaceScope {
+	public abstract fun getMode ()Llu/ios/vitral/WorkspaceMode;
+}
+

@@ -42,13 +42,13 @@ android {
     compileSdk { version = release(37) { minorApiLevel = 2 } }
     defaultConfig {
         minSdk = 28
-        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
     buildFeatures { compose = true }
+    testOptions { unitTests { isIncludeAndroidResources = true } }
     lint {
         warningsAsErrors = true
         disable += setOf("GradleDependency", "AndroidGradlePluginVersion", "NewerVersionAvailable", "OldTargetApi")
@@ -62,12 +62,11 @@ dependencies {
     api(libs.compose.foundation)
     implementation(libs.compose.material3)
     implementation(libs.activity.compose)
-    implementation(libs.compose.tooling.preview)
+    debugImplementation(libs.compose.tooling.preview)
     debugImplementation(libs.compose.tooling)
     testImplementation(libs.junit)
-    androidTestImplementation(platform(libs.compose.bom))
-    androidTestImplementation(libs.compose.test.junit4)
-    androidTestImplementation(libs.androidx.test.junit)
-    androidTestImplementation(libs.androidx.test.runner)
+    testImplementation(platform(libs.compose.bom))
+    testImplementation(libs.compose.test.junit4)
+    testImplementation(libs.robolectric)
     debugImplementation(libs.compose.test.manifest)
 }

@@ -217,7 +217,7 @@ public fun Workspace(
                 val progress = shown.getValue(side)
                 val present by remember(progress) { derivedStateOf { progress.value > 0.001f } }
                 if (present || panel.visible) {
-                    val body: @Composable () -> Unit = { ProvideContent(VitralTheme.colors.ink, VitralTheme.typography.body) { scope.panelContent(panel) } }
+                    val body: @Composable () -> Unit = { ProvideContent(VitralTheme.colors.ink, VitralTheme.typography.body) { scope.PanelContent(panel) } }
                     if (resolved == WorkspaceMode.Docked) {
                         Docked(side, panel, sizes.getValue(side), progress, transition, windowInsets, shown, sizes, body)
                     } else {
@@ -236,7 +236,7 @@ public fun Workspace(
 }
 
 @Composable
-private fun WorkspaceScope.panelContent(panel: WorkspacePanel) = panel.content(this)
+private fun WorkspaceScope.PanelContent(panel: WorkspacePanel) = panel.content(this)
 
 /** Closes the other panels as one opens, or all but one when that starts to be the rule. */
 @Composable

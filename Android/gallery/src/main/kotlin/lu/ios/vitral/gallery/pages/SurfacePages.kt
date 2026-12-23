@@ -27,7 +27,6 @@ import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.StrokeCap
-import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.res.imageResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
@@ -75,6 +74,7 @@ import lu.ios.vitral.gallery.GalleryScope
 import lu.ios.vitral.gallery.OnBackdrop
 import lu.ios.vitral.gallery.R
 import lu.ios.vitral.gallery.Sample
+import lu.ios.vitral.gallery.isCompact
 import lu.ios.vitral.glass
 import lu.ios.vitral.tokens.Spacing
 import lu.ios.vitral.tokens.counterAccents
@@ -328,7 +328,7 @@ fun GalleryScope.OverlaysPage() {
     Sample("AdaptiveSheet: a bottom sheet, or a panel where there's room") {
         SecondaryButton({ sheet = true }) { Text("Open") }
         if (sheet) {
-            AdaptiveSheet({ sheet = false }, compact = LocalConfiguration.current.screenWidthDp < 600) {
+            AdaptiveSheet({ sheet = false }, compact = isCompact()) {
                 Column(Modifier.padding(Spacing.ExtraLarge), Arrangement.spacedBy(Spacing.Large)) {
                     Text("Inhalation", style = VitralTheme.typography.title)
                     Text("Twelve compartments, from the lungs to the blood and on.")

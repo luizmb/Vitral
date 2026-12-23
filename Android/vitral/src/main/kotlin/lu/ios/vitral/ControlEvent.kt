@@ -119,7 +119,7 @@ internal fun Modifier.continuousControl(
     val emit by rememberUpdatedState(onEvent)
     val isRtl = LocalLayoutDirection.current == LayoutDirection.Rtl
     val gestures = if (!enabled) Modifier else Modifier.pointerInput(resets) {
-        var lastTap = 0L
+        var lastTap: Long? = null
         awaitEachGesture {
             val down = awaitFirstDown()
             val start = current
@@ -152,8 +152,8 @@ internal fun Modifier.continuousControl(
             when {
                 tapped && resets -> {
                     emit(ControlEvent.Cancelled)
-                    val isSecond = down.uptimeMillis - lastTap < viewConfiguration.doubleTapTimeoutMillis
-                    lastTap = if (isSecond) 0 else up.uptimeMillis
+                    val isSecond = lastTap?.let { down.uptimeMillis - it < viewConfiguration.doubleTapTimeoutMillis } == true
+                    lastTap = if (isSecond) null else up.uptimeMillis
                     if (isSecond) {
                         haptics.performHapticFeedback(HapticFeedbackType.Confirm)
                         emit(ControlEvent.ResetRequested)

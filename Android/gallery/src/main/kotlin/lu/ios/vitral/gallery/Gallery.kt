@@ -31,7 +31,6 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.Layout
-import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.heading
@@ -121,7 +120,7 @@ interface GalleryScope {
 }
 
 /**
- * The Gallery: its shelves, a shelf's pages, a page. On a wide screen the shelves stay beside the page.
+ * The Gallery: its shelves, a shelf's pages, a page.
  */
 @Composable
 fun Gallery(appearance: Appearance, onAppearanceChange: (Appearance) -> Unit, firstPage: GalleryPage?, firstScroll: Int) {
@@ -153,7 +152,7 @@ fun Gallery(appearance: Appearance, onAppearanceChange: (Appearance) -> Unit, fi
         }
     }
     code?.let { title ->
-        AdaptiveSheet({ code = null }, LocalConfiguration.current.screenWidthDp < 600) {
+        AdaptiveSheet({ code = null }, isCompact()) {
             Column(Modifier.verticalScroll(rememberScrollState()).padding(Spacing.Large), Arrangement.spacedBy(Spacing.Medium)) {
                 Text(title, style = VitralTheme.typography.title)
                 CodeBlock(sampleCode(LocalContext.current.assets, title))
