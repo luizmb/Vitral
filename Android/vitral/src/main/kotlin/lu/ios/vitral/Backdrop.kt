@@ -24,17 +24,19 @@ import androidx.compose.ui.graphics.layer.CompositingStrategy
 import androidx.compose.ui.graphics.layer.drawLayer
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalInspectionMode
 import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.imageResource
 import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.toSize
+import kotlin.coroutines.coroutineContext
+import kotlin.math.max
+import kotlin.math.roundToInt
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import lu.ios.vitral.tokens.VitralColors
-import kotlin.math.max
-import kotlin.math.roundToInt
 
 /**
  * What a screen's glass stands in front of, edge to edge. Put it in a [GlassScene]'s `backdrop`.
@@ -52,9 +54,11 @@ public fun Backdrop(style: BackdropStyle, modifier: Modifier = Modifier) {
 
     if (scene != null && VitralTheme.glassEffects.supported == GlassEffects.Frosted) {
         val density = LocalDensity.current
+        // A preview or a screenshot is of one moment, so there it can't come in later.
+        val isPicture = LocalInspectionMode.current
         LaunchedEffect(scene, style, colors, size, density) {
             if (size.width > 0 && size.height > 0) {
-                scene.frosted = withContext(Dispatchers.Default) { frostedBackdrop(style, colors, size, density, textures) }
+                scene.frosted = withContext(if (isPicture) coroutineContext else Dispatchers.Default) { frostedBackdrop(style, colors, size, density, textures) }
             }
         }
         DisposableEffect(scene) { onDispose { scene.frosted = null } }

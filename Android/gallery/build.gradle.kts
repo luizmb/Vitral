@@ -1,6 +1,7 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.compose.compiler)
+    alias(libs.plugins.roborazzi)
 }
 
 // The wallpapers live once, in the repository's Wallpapers folder, for any app to copy in; this is an
@@ -80,12 +81,20 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
     buildFeatures { compose = true }
-    testOptions { unitTests { isIncludeAndroidResources = true } }
+    testOptions {
+        unitTests {
+            isIncludeAndroidResources = true
+            // Glass is drawn by the graphics pipeline, so the pictures have to come from it.
+            all { it.systemProperty("robolectric.pixelCopyRenderMode", "hardware") }
+        }
+    }
     lint {
         warningsAsErrors = true
         disable += setOf("GradleDependency", "AndroidGradlePluginVersion", "NewerVersionAvailable", "OldTargetApi")
     }
 }
+
+roborazzi { outputDir.set(layout.projectDirectory.dir("screenshots")) }
 
 dependencies {
     implementation(project(":vitral"))
@@ -95,5 +104,6 @@ dependencies {
     testImplementation(platform(libs.compose.bom))
     testImplementation(libs.compose.test.junit4)
     testImplementation(libs.robolectric)
+    testImplementation(libs.roborazzi)
     debugImplementation(libs.compose.test.manifest)
 }

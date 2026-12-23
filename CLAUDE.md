@@ -80,5 +80,6 @@ pre-render by swapping the window's root controller: it leaks appearance into la
 - **Both or a reason.** A component added on one side is added on the other, with a page in both
   Galleries, or the reason goes in `Android/README.md`.
 - **Nothing reads the device** except `VitralTheme`'s default for dark mode. Words are parameters.
-- Before a commit: `./gradlew testDebugUnitTest lintDebug checkApi`. A changed API is `updateApi`, in the
+- Before a commit: `./gradlew testDebugUnitTest verifyRoborazziDebug lintDebug checkApi`. A page that is meant to look
+  different is `recordRoborazziDebug`: look at every picture that changed before committing it. A changed API is `updateApi`, in the
   same commit.
