@@ -1,0 +1,28 @@
+{
+  "themes": [
+    {
+      "name": "neon",
+      "about": "Bright colours on a dark slate: the theme used across the editors and the blog.",
+      "background": "#1E2028",
+      "colours": {
+        "plain": "#FFFFFF",
+        "keyword": "#FFE400",
+        "string": "#FF2700",
+        "regex": "#FF2700",
+        "number": "#FF00E3",
+        "comment": "#16FF00",
+        "docComment": "#17BF06",
+        "mark": "#92A1B1",
+        "attribute": "#22FEF0",
+        "typeDeclaration": "#5DD8FF",
+        "otherDeclaration": "#41A1C0",
+        "type": "#3EA58F",
+        "variable": "#65DCF3",
+        "functionCall": "#3F90CF",
+        "constant": "#00FFC1",
+        "macro": "#E58800",
+        "preprocessor": "#FF8F04"
+      }
+    }
+  ]
+}

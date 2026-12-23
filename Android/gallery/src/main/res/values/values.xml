@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Vitral</string>
+    <color name="icon_ground">#0E5E6F</color>
+    <style name="Gallery" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

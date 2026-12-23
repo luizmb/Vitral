@@ -1,6 +1,8 @@
 # Vitral
 
-A Liquid Glass design system for SwiftUI (iOS 26 and macOS 26).
+A Liquid Glass design system for SwiftUI (iOS 26 and macOS 26) and Jetpack Compose (Android 9 and
+later). This page is about the Swift library; [Android/README.md](Android/README.md) is about the
+Compose one. Both take their values from the JSON files in `Tokens/`, and share nothing else.
 
 *Vitral* is Portuguese for stained glass: small pieces put together into a picture. That's how the
 library works. It has two products:

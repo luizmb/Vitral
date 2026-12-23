@@ -1,0 +1,124 @@
+{
+  "about": "iOS takes each style from Dynamic Type. Android has no such list, so each style gives its size and line height there, in sp.",
+  "styles": [
+    {
+      "name": "largeTitle",
+      "androidSize": 34,
+      "androidLine": 42
+    },
+    {
+      "name": "title",
+      "androidSize": 28,
+      "androidLine": 36
+    },
+    {
+      "name": "title2",
+      "androidSize": 24,
+      "androidLine": 32
+    },
+    {
+      "name": "title3",
+      "androidSize": 20,
+      "androidLine": 28
+    },
+    {
+      "name": "headline",
+      "androidSize": 16,
+      "androidLine": 24
+    },
+    {
+      "name": "subheadline",
+      "androidSize": 14,
+      "androidLine": 20
+    },
+    {
+      "name": "body",
+      "androidSize": 16,
+      "androidLine": 24
+    },
+    {
+      "name": "callout",
+      "androidSize": 15,
+      "androidLine": 22
+    },
+    {
+      "name": "footnote",
+      "androidSize": 13,
+      "androidLine": 18
+    },
+    {
+      "name": "caption",
+      "androidSize": 12,
+      "androidLine": 16
+    },
+    {
+      "name": "caption2",
+      "androidSize": 11,
+      "androidLine": 16
+    }
+  ],
+  "tokens": [
+    {
+      "name": "title",
+      "style": "title3",
+      "weight": "bold",
+      "design": "default"
+    },
+    {
+      "name": "body",
+      "style": "body",
+      "weight": "regular",
+      "design": "default"
+    },
+    {
+      "name": "bodyStrong",
+      "style": "body",
+      "weight": "semibold",
+      "design": "default"
+    },
+    {
+      "name": "control",
+      "style": "body",
+      "weight": "semibold",
+      "design": "default"
+    },
+    {
+      "name": "controlSmall",
+      "style": "subheadline",
+      "weight": "semibold",
+      "design": "default"
+    },
+    {
+      "name": "detail",
+      "style": "footnote",
+      "weight": "regular",
+      "design": "default"
+    },
+    {
+      "name": "value",
+      "style": "body",
+      "weight": "semibold",
+      "design": "monospaced"
+    },
+    {
+      "name": "code",
+      "about": "Code, in the system's monospaced face (SF Mono): a block of it, and a smaller size for long listings.",
+      "style": "body",
+      "weight": "regular",
+      "design": "monospaced"
+    },
+    {
+      "name": "codeSmall",
+      "style": "footnote",
+      "weight": "regular",
+      "design": "monospaced"
+    },
+    {
+      "name": "sectionLabel",
+      "about": "Uppercase section headers.",
+      "style": "caption",
+      "weight": "semibold",
+      "design": "default"
+    }
+  ]
+}

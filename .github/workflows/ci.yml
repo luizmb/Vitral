@@ -17,6 +17,8 @@ jobs:
     runs-on: macos-26
     steps:
       - uses: actions/checkout@v4
+      # The generated Swift and Kotlin say what Tokens/*.json does.
+      - run: swift Scripts/GenerateTokens.swift --check
       - run: swift test
       - run: brew install xcodegen
       - run: xcodegen generate
@@ -30,3 +32,23 @@ jobs:
         working-directory: Gallery
         env:
           TEST_RUNNER_CI: "true"
+
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: gradle
+      # Robolectric runs the behaviour tests on Android 9 and 16 without a device.
+      - run: ./gradlew testDebugUnitTest lintDebug checkApi :gallery:assembleRelease --continue
+        working-directory: Android
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: android
+          path: |
+            Android/*/build/reports
+            Android/gallery/build/outputs/apk/release/*.apk

@@ -16,12 +16,3 @@ public struct PanelSize: Hashable, Sendable {
         Swift.min(Swift.max(size, min), max)
     }
 }
-
-public extension PanelSize {
-    /// A list to pick from, leading.
-    static let sidebar = PanelSize(min: 220, ideal: 264, max: 380)
-    /// Properties of what's picked, trailing.
-    static let inspector = PanelSize(min: 280, ideal: 326, max: 520)
-    /// Output, logs, a console, at the bottom (its height).
-    static let console = PanelSize(min: 120, ideal: 220, max: 520)
-}

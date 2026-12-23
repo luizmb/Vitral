@@ -1,0 +1,117 @@
+{
+  "glyphs": [
+    {
+      "name": "checkmark",
+      "sfSymbol": "checkmark",
+      "materialSymbol": "check"
+    },
+    {
+      "name": "close",
+      "sfSymbol": "xmark",
+      "materialSymbol": "close"
+    },
+    {
+      "name": "add",
+      "sfSymbol": "plus",
+      "materialSymbol": "add"
+    },
+    {
+      "name": "chevronBack",
+      "sfSymbol": "chevron.left",
+      "materialSymbol": "chevron_left"
+    },
+    {
+      "name": "chevronForward",
+      "sfSymbol": "chevron.right",
+      "materialSymbol": "chevron_right"
+    },
+    {
+      "name": "chevronBackDouble",
+      "sfSymbol": "chevron.left.2",
+      "materialSymbol": "keyboard_double_arrow_left"
+    },
+    {
+      "name": "chevronForwardDouble",
+      "sfSymbol": "chevron.right.2",
+      "materialSymbol": "keyboard_double_arrow_right"
+    },
+    {
+      "name": "warning",
+      "sfSymbol": "exclamationmark.triangle",
+      "materialSymbol": "warning"
+    },
+    {
+      "name": "error",
+      "sfSymbol": "exclamationmark.octagon",
+      "materialSymbol": "dangerous"
+    },
+    {
+      "name": "info",
+      "sfSymbol": "info.circle",
+      "materialSymbol": "info"
+    },
+    {
+      "name": "success",
+      "sfSymbol": "checkmark.circle",
+      "materialSymbol": "check_circle"
+    },
+    {
+      "name": "retry",
+      "sfSymbol": "arrow.clockwise",
+      "materialSymbol": "refresh"
+    },
+    {
+      "name": "play",
+      "sfSymbol": "play.fill",
+      "materialSymbol": "play_arrow_fill1"
+    },
+    {
+      "name": "search",
+      "sfSymbol": "magnifyingglass",
+      "materialSymbol": "search"
+    },
+    {
+      "name": "clear",
+      "about": "Clears a field.",
+      "sfSymbol": "xmark.circle.fill",
+      "materialSymbol": "cancel_fill1"
+    },
+    {
+      "name": "lock",
+      "sfSymbol": "lock",
+      "materialSymbol": "lock"
+    },
+    {
+      "name": "appearanceSystem",
+      "sfSymbol": "circle.lefthalf.filled",
+      "materialSymbol": "contrast"
+    },
+    {
+      "name": "appearanceLight",
+      "sfSymbol": "sun.max",
+      "materialSymbol": "light_mode"
+    },
+    {
+      "name": "appearanceDark",
+      "sfSymbol": "moon",
+      "materialSymbol": "dark_mode"
+    },
+    {
+      "name": "panelLeading",
+      "about": "Shows or hides a workspace's leading panel (a sidebar) or its trailing one (an inspector).",
+      "sfSymbol": "sidebar.left",
+      "materialSymbol": "left_panel_open"
+    },
+    {
+      "name": "panelTrailing",
+      "sfSymbol": "sidebar.right",
+      "materialSymbol": "right_panel_open"
+    },
+    {
+      "name": "panelBottom",
+      "about": "Shows or hides a workspace's bottom panel (a console).",
+      "sfSymbol": "rectangle.bottomthird.inset.filled",
+      "materialSymbol": "bottom_panel_open"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "space": [
+    {
+      "name": "hairline",
+      "value": 2.0
+    },
+    {
+      "name": "extraSmall",
+      "value": 4.0
+    },
+    {
+      "name": "small",
+      "value": 8.0
+    },
+    {
+      "name": "medium",
+      "value": 12.0
+    },
+    {
+      "name": "large",
+      "value": 16.0
+    },
+    {
+      "name": "extraLarge",
+      "value": 24.0
+    },
+    {
+      "name": "huge",
+      "value": 32.0
+    }
+  ],
+  "radius": [
+    {
+      "name": "extraSmall",
+      "value": 6.0
+    },
+    {
+      "name": "small",
+      "value": 8.0
+    },
+    {
+      "name": "medium",
+      "value": 12.0
+    },
+    {
+      "name": "large",
+      "value": 16.0
+    },
+    {
+      "name": "card",
+      "value": 22.0
+    },
+    {
+      "name": "sheet",
+      "value": 26.0
+    }
+  ],
+  "size": [
+    {
+      "name": "hitTarget",
+      "about": "The smallest a tappable area should be (each platform's guideline).",
+      "value": 44.0,
+      "android": 48.0
+    },
+    {
+      "name": "controlSmall",
+      "value": 32.0
+    },
+    {
+      "name": "controlMedium",
+      "value": 40.0
+    },
+    {
+      "name": "controlLarge",
+      "value": 52.0
+    },
+    {
+      "name": "selectionMark",
+      "about": "A checkbox's or radio button's mark.",
+      "value": 21.0
+    },
+    {
+      "name": "swatch",
+      "about": "One circle of a swatch stack.",
+      "value": 22.0
+    },
+    {
+      "name": "icon",
+      "about": "An icon in an icon group, an app icon's size.",
+      "value": 62.0
+    },
+    {
+      "name": "iconTile",
+      "about": "A tile in an icon group: the icon, a title of up to two lines and a line under it.",
+      "value": 116.0
+    },
+    {
+      "name": "hairline",
+      "about": "A divider's thickness.",
+      "value": 0.5
+    },
+    {
+      "name": "floatingPanel",
+      "about": "The widest a small floating panel grows (progress, a short message): it reads as one thought, not a page.",
+      "value": 320.0
+    },
+    {
+      "name": "workspaceContent",
+      "about": "The least a workspace leaves its content when panels dock beside it.",
+      "value": 400.0
+    },
+    {
+      "name": "workspaceSheets",
+      "about": "Below this width a workspace shows its panels as sheets.",
+      "value": 600.0
+    }
+  ],
+  "panels": [
+    {
+      "name": "sidebar",
+      "about": "A list to pick from, leading.",
+      "min": 220.0,
+      "ideal": 264.0,
+      "max": 380.0
+    },
+    {
+      "name": "inspector",
+      "about": "Properties of what's picked, trailing.",
+      "min": 280.0,
+      "ideal": 326.0,
+      "max": 520.0
+    },
+    {
+      "name": "console",
+      "about": "Output, logs, a console, at the bottom (its height).",
+      "min": 120.0,
+      "ideal": 220.0,
+      "max": 520.0
+    }
+  ]
+}

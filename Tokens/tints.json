@@ -1,0 +1,56 @@
+{
+  "surface": {
+    "light": 0.18,
+    "dark": 0.26
+  },
+  "tints": [
+    {
+      "name": "blue",
+      "hue": "#3B82F6",
+      "ink": {
+        "light": "#1F5FBF",
+        "dark": "#9CC4FF"
+      }
+    },
+    {
+      "name": "teal",
+      "hue": "#14B8C4",
+      "ink": {
+        "light": "#0E7279",
+        "dark": "#7FDDE2"
+      }
+    },
+    {
+      "name": "green",
+      "hue": "#34C759",
+      "ink": {
+        "light": "#2A7439",
+        "dark": "#93DDA4"
+      }
+    },
+    {
+      "name": "amber",
+      "hue": "#F5A524",
+      "ink": {
+        "light": "#8F5300",
+        "dark": "#F7C979"
+      }
+    },
+    {
+      "name": "pink",
+      "hue": "#F0609E",
+      "ink": {
+        "light": "#A82E66",
+        "dark": "#FFA6CE"
+      }
+    },
+    {
+      "name": "violet",
+      "hue": "#8B5CF6",
+      "ink": {
+        "light": "#6542C2",
+        "dark": "#C6AEFF"
+      }
+    }
+  ]
+}

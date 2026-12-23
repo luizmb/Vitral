@@ -1,6 +1,8 @@
-/// A soft hue for telling things apart: compartments, lanes, tags, card headers. Each comes as a
-/// pastel `surface` and an `ink` strong enough to read on it, in light and dark. Tints carry no
-/// meaning of their own: amber is not a warning (feedback colours are for that).
+// Generated from Tokens/*.json by Scripts/GenerateTokens.swift. Edit the JSON, not this file.
+
+/// A soft hue for telling things apart: compartments, lanes, tags, card headers. Each comes as
+/// a pastel `surface` and an `ink` strong enough to read on it, in light and dark. Tints carry
+/// no meaning of their own: amber is not a warning (feedback colours are for that).
 public enum Tint: String, CaseIterable, Hashable, Sendable {
     case blue, teal, green, amber, pink, violet
 

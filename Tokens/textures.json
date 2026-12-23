@@ -1,0 +1,120 @@
+{
+  "textures": [
+    {
+      "name": "wood",
+      "about": "Cherry in light mode, sapele (African mahogany) in dark mode.",
+      "family": "woods",
+      "followsAppearance": true
+    },
+    {
+      "name": "woodPale",
+      "about": "Ash in light mode, black walnut in dark mode.",
+      "family": "woods",
+      "followsAppearance": true
+    },
+    {
+      "name": "oak",
+      "family": "woods"
+    },
+    {
+      "name": "walnut",
+      "family": "woods"
+    },
+    {
+      "name": "teak",
+      "family": "woods"
+    },
+    {
+      "name": "rosewood",
+      "family": "woods"
+    },
+    {
+      "name": "lacqueredCherry",
+      "family": "woods"
+    },
+    {
+      "name": "hinoki",
+      "family": "woods"
+    },
+    {
+      "name": "planks",
+      "family": "woods"
+    },
+    {
+      "name": "marble",
+      "family": "stones"
+    },
+    {
+      "name": "marbleTiles",
+      "family": "stones"
+    },
+    {
+      "name": "marbleMosaic",
+      "family": "stones"
+    },
+    {
+      "name": "terrazzo",
+      "family": "stones"
+    },
+    {
+      "name": "slate",
+      "family": "stones"
+    },
+    {
+      "name": "slatePatterned",
+      "family": "stones"
+    },
+    {
+      "name": "sandstone",
+      "family": "stones"
+    },
+    {
+      "name": "granite",
+      "family": "stones"
+    },
+    {
+      "name": "concrete",
+      "family": "stones"
+    },
+    {
+      "name": "linen",
+      "family": "fabrics"
+    },
+    {
+      "name": "cotton",
+      "family": "fabrics"
+    },
+    {
+      "name": "denim",
+      "family": "fabrics"
+    },
+    {
+      "name": "velvet",
+      "family": "fabrics"
+    },
+    {
+      "name": "corduroy",
+      "family": "fabrics"
+    },
+    {
+      "name": "herringbone",
+      "family": "fabrics"
+    },
+    {
+      "name": "leather",
+      "family": "fabrics"
+    },
+    {
+      "name": "leatherWhite",
+      "family": "fabrics"
+    },
+    {
+      "name": "leatherRed",
+      "family": "fabrics"
+    },
+    {
+      "name": "metalPlate",
+      "family": "metals"
+    }
+  ]
+}
