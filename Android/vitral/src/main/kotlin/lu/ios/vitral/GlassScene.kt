@@ -20,6 +20,7 @@ import androidx.compose.ui.graphics.GraphicsContext
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.TileMode
 import androidx.compose.ui.graphics.drawscope.ContentDrawScope
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.layer.GraphicsLayer
 import androidx.compose.ui.graphics.layer.drawLayer
 import androidx.compose.ui.layout.LayoutCoordinates
@@ -100,7 +101,8 @@ public class GlassSceneState internal constructor() {
 public fun rememberGlassSceneState(): GlassSceneState = remember { GlassSceneState() }
 
 /** Makes the glass drawn with [state] show this. For the usual case see [GlassScene]. */
-public fun Modifier.glassSource(state: GlassSceneState): Modifier = this then GlassSourceElement(state)
+// In a layer of its own: sharing one with the glass over it, each would have the other drawn again, for ever.
+public fun Modifier.glassSource(state: GlassSceneState): Modifier = this.graphicsLayer() then GlassSourceElement(state)
 
 /** Makes the glass in [content] show what [state] sees behind it. */
 @Composable

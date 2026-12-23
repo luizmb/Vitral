@@ -24,7 +24,10 @@ class GlassSceneTests {
     @get:Rule
     val compose = createAndroidComposeRule<ComponentActivity>()
 
-    /** A backdrop that asked to be drawn again whenever it was drawn kept every still screen at full tilt. */
+    /**
+     * A backdrop drawn again whenever it was drawn kept every still screen at full tilt: by itself, or through the glass
+     * over it, which follows it.
+     */
     // On Android 9 taking the picture draws everything again by itself, so there it would tell nothing.
     @Config(sdk = [36])
     @Test
@@ -32,7 +35,7 @@ class GlassSceneTests {
         val state = GlassSceneState()
         compose.setContent {
             VitralTheme(darkTheme = false) {
-                GlassScene({ Backdrop(BackdropStyle.Grid()) }, Modifier.fillMaxSize(), state) { Text("Still") }
+                GlassScene({ Backdrop(BackdropStyle.Grid()) }, Modifier.fillMaxSize(), state) { GlassPanel { Text("Still") } }
             }
         }
         // Each picture draws what asked to be drawn since the last one.
