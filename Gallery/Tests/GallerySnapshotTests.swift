@@ -10,8 +10,8 @@ import VitralTokens
 /// real window, which is why these run hosted in the Gallery app.
 ///
 /// Rasterising differs across CPU architectures and simulator versions, so references only compare
-/// on the machine that recorded them (iPhone 17 Pro Max simulator). CI sets `TEST_RUNNER_CI` and
-/// skips them. Liquid Glass dithers faintly from frame to frame, so a few pixels in two hundred may
+/// on an Intel Mac with the iPhone 17 Pro Max simulator on iOS 26.5, as they were recorded. CI does
+/// that in its `snapshots` job; its arm64 job sets `TEST_RUNNER_CI` and skips them. Liquid Glass dithers faintly from frame to frame, so a few pixels in two hundred may
 /// drift in colour; a layout change moves far more than that. Recorded at 1x: enough to see layout,
 /// wrapping and colour, at a ninth of a 3x image's size.
 @MainActor

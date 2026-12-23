@@ -117,6 +117,8 @@ A knob or fader redraws when a parameter changes, so give it the same `valueText
 ```bash
 cd Android
 ./gradlew testDebugUnitTest          # behaviour, on Android 9 and 16 (Robolectric; no device needed)
+./gradlew verifyRoborazziDebug       # every Gallery page against its pictures in gallery/screenshots
+./gradlew recordRoborazziDebug       # takes the pictures again, after a change that is meant to be seen
 ./gradlew lintDebug checkApi
 ./gradlew :gallery:installRelease    # release: debug builds of Compose are much slower
 ```
