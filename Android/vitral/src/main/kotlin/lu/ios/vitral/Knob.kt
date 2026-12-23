@@ -169,7 +169,7 @@ public fun Knob(
     style: KnobStyle = KnobDefaults.style(),
     onValueChangeFinished: () -> Unit = {},
 ): Unit = Knob(
-    value, writingEvents(resetValue, onValueChange, onValueChangeFinished), label, valueText, modifier, enabled, scale, drag, startAngle, endAngle, detents,
+    value, label, valueText, writingEvents(resetValue, onValueChange, onValueChangeFinished), modifier, enabled, scale, drag, startAngle, endAngle, detents,
     resetsOnDoubleTap = resetValue != null, style,
 )
 
@@ -180,9 +180,9 @@ public fun Knob(
 @Composable
 public fun Knob(
     value: Double,
-    onEvent: (ControlEvent) -> Unit,
     label: String,
     valueText: (Double) -> String,
+    onEvent: (ControlEvent) -> Unit,
     modifier: Modifier = Modifier,
     enabled: Boolean = true,
     scale: ValueScale = ValueScale(),

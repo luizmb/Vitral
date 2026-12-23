@@ -177,7 +177,7 @@ public fun Fader(
     style: FaderStyle = FaderDefaults.style(),
     onValueChangeFinished: () -> Unit = {},
 ): Unit = Fader(
-    value, writingEvents(resetValue, onValueChange, onValueChangeFinished), label, valueText, modifier, enabled, scale, orientation, drag, origin, detents,
+    value, label, valueText, writingEvents(resetValue, onValueChange, onValueChangeFinished), modifier, enabled, scale, orientation, drag, origin, detents,
     resetsOnDoubleTap = resetValue != null, labels, style,
 )
 
@@ -188,9 +188,9 @@ public fun Fader(
 @Composable
 public fun Fader(
     value: Double,
-    onEvent: (ControlEvent) -> Unit,
     label: String,
     valueText: (Double) -> String,
+    onEvent: (ControlEvent) -> Unit,
     modifier: Modifier = Modifier,
     enabled: Boolean = true,
     scale: ValueScale = ValueScale(),

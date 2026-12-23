@@ -181,12 +181,13 @@ public fun Modifier.edgeFade(top: Dp = 0.dp, bottom: Dp = 0.dp, depth: EdgeFadeD
     graphicsLayer { compositingStrategy = CompositingStrategy.Offscreen }.drawWithContent {
         drawContent()
         val least = Color.Black.copy(alpha = if (depth == EdgeFadeDepth.Soft) 0.3f else 0f)
-        val middle = Color.Black.copy(alpha = if (depth == EdgeFadeDepth.Soft) 0.6f else 0.25f)
+        // Deep keeps the content away for most of the way, where a bar's title or a button sits.
+        val (middle, reach) = if (depth == EdgeFadeDepth.Soft) Color.Black.copy(alpha = 0.6f) to 0.5f else Color.Black.copy(alpha = 0.08f) to 0.7f
         if (top > 0.dp) {
-            drawRect(Brush.verticalGradient(0f to least, 0.5f to middle, 1f to Color.Black, endY = top.toPx()), size = Size(size.width, top.toPx()), blendMode = BlendMode.DstIn)
+            drawRect(Brush.verticalGradient(0f to least, reach to middle, 1f to Color.Black, endY = top.toPx()), size = Size(size.width, top.toPx()), blendMode = BlendMode.DstIn)
         }
         if (bottom > 0.dp) {
             val from = size.height - bottom.toPx()
-            drawRect(Brush.verticalGradient(0f to Color.Black, 0.5f to middle, 1f to least, startY = from, endY = size.height), Offset(0f, from), Size(size.width, bottom.toPx()), blendMode = BlendMode.DstIn)
+            drawRect(Brush.verticalGradient(0f to Color.Black, 1f - reach to middle, 1f to least, startY = from, endY = size.height), Offset(0f, from), Size(size.width, bottom.toPx()), blendMode = BlendMode.DstIn)
         }
     }
