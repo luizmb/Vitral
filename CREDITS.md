@@ -42,3 +42,8 @@ Seamless tiles from [Poly Haven](https://polyhaven.com), CC0 1.0 (no attribution
 ## Illustrations
 
 Drawn for Vitral (`Sources/Vitral/Resources/Illustrations.xcassets`), Apache 2.0 like the code.
+
+## Android's icons
+
+The icons in `Android/vitral/src/main/res/drawable` and the Android Gallery's are
+[Material Symbols](https://github.com/google/material-design-icons) by Google, Apache 2.0.

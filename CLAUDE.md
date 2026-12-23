@@ -10,6 +10,10 @@ Guidance for working in this repository.
 - `Sources/Vitral`: SwiftUI components. `Bridging/` is the only place tokens become SwiftUI values
   (`Color(_:)`, `Font(_:)`, `Glass.token(_:)`, `Image(_:)`, `FinishedShape`) and the token-taking
   view modifiers.
+- `Tokens/`: the values both platforms use, in JSON. `swift Scripts/GenerateTokens.swift` writes the
+  Swift and Kotlin from them; never edit a file under `Generated/` or `generated/`.
+- `Android/`: the Jetpack Compose library and its Gallery, on their own Gradle build. See
+  `Android/README.md`, which lists the names on both sides and where they differ.
 - `Gallery/`: an XcodeGen app showing every token, resource and component. It hosts the snapshot
   tests (`GallerySnapshotTests`), since glass renders only in a real window.
 
@@ -65,3 +69,16 @@ pre-render by swapping the window's root controller: it leaks appearance into la
 - No column alignment with extra spaces.
 - Swift Testing (`@Suite`, `@Test`, `#expect`).
 - Everything `Sendable`; closures in components are `@MainActor`.
+
+## Android
+
+- **Native, not translated.** The Swift library says how things look and behave, never what the Kotlin
+  API is. Follow Compose's API guidelines: `modifier` first of the optional parameters, content in slots,
+  `XxxDefaults` objects, hoisted state, `enabled` and `interactionSource` where Material has them.
+- **The same look.** Colours, spacing, shapes, glass and finishes match iOS. What belongs to the platform
+  (ripples, haptics, pickers, Back, TalkBack, 48 dp of touch, right to left) is Android's.
+- **Both or a reason.** A component added on one side is added on the other, with a page in both
+  Galleries, or the reason goes in `Android/README.md`.
+- **Nothing reads the device** except `VitralTheme`'s default for dark mode. Words are parameters.
+- Before a commit: `./gradlew testDebugUnitTest lintDebug checkApi`. A changed API is `updateApi`, in the
+  same commit.

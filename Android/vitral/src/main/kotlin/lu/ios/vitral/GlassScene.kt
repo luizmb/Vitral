@@ -1,5 +1,7 @@
 package lu.ios.vitral
 
+import android.os.Build
+import androidx.annotation.RequiresApi
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxScope
 import androidx.compose.runtime.Composable
@@ -13,7 +15,10 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.BlurEffect
+import androidx.compose.ui.graphics.GraphicsContext
 import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.TileMode
 import androidx.compose.ui.graphics.drawscope.ContentDrawScope
 import androidx.compose.ui.graphics.layer.GraphicsLayer
 import androidx.compose.ui.graphics.layer.drawLayer
@@ -24,7 +29,9 @@ import androidx.compose.ui.node.GlobalPositionAwareModifierNode
 import androidx.compose.ui.node.ModifierNodeElement
 import androidx.compose.ui.node.requireGraphicsContext
 import androidx.compose.ui.platform.InspectorInfo
+import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.IntSize
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.toIntSize
 
 /**
@@ -58,6 +65,32 @@ public class GlassSceneState internal constructor() {
     /** What's behind, as it was last drawn; [drawings] counts the times, so glass follows. */
     internal var layer: GraphicsLayer? = null
     internal var drawings by mutableIntStateOf(0)
+
+    /**
+     * What's behind, blurred whole, once for each radius asked for: while it holds still, all the
+     * glass over it shares these instead of blurring its own piece again on every frame.
+     */
+    private val blurred = mutableMapOf<Float, SharedBlur>()
+
+    private class SharedBlur(val layer: GraphicsLayer) {
+        var drawing = -1
+    }
+
+    @RequiresApi(Build.VERSION_CODES.S)
+    internal fun blurred(radius: Float, density: Density, direction: LayoutDirection, context: GraphicsContext): GraphicsLayer? {
+        val source = layer?.takeIf { !it.isReleased } ?: return null
+        val shared = blurred.getOrPut(radius) { SharedBlur(context.createGraphicsLayer().apply { renderEffect = BlurEffect(radius, radius, TileMode.Clamp) }) }
+        if (shared.drawing != drawings || shared.layer.size != size) {
+            shared.layer.record(density, direction, size) { drawLayer(source) }
+            shared.drawing = drawings
+        }
+        return shared.layer
+    }
+
+    internal fun release(context: GraphicsContext) {
+        blurred.values.forEach { context.releaseGraphicsLayer(it.layer) }
+        blurred.clear()
+    }
 
     /** The backdrop blurred once, small, for where a live blur can't be had. */
     internal var frosted by mutableStateOf<ImageBitmap?>(null)
@@ -96,12 +129,14 @@ private class GlassSourceNode(private var state: GlassSceneState) : Modifier.Nod
     }
 
     override fun onDetach() {
+        state.release(requireGraphicsContext())
         state.layer?.let { requireGraphicsContext().releaseGraphicsLayer(it) }
         state.layer = null
     }
 
     fun update(new: GlassSceneState) {
         if (new === state) return
+        state.release(requireGraphicsContext())
         new.layer = state.layer
         state.layer = null
         state = new

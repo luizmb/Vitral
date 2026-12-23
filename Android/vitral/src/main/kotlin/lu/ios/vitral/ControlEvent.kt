@@ -14,6 +14,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.input.key.Key
 import androidx.compose.ui.input.key.KeyEventType
@@ -168,6 +169,8 @@ internal fun Modifier.continuousControl(
         }
     }
     return this
+        // A layer of its own: as it moves, the glass around it isn't drawn again.
+        .graphicsLayer()
         .then(gestures)
         .onKeyEvent {
             val by = when (it.key) {

@@ -87,14 +87,24 @@ fun OnBackdrop(backdrop: BackdropStyle, modifier: Modifier = Modifier, padding: 
     }
 }
 
-/** Writes numbers and dates in one locale, never the device's: Vitral formats nothing itself. */
+/**
+ * Writes numbers and dates in one locale, never the device's: Vitral formats nothing itself.
+ *
+ * Asked twice for the same writer it gives the same one, so a control whose value hasn't changed isn't
+ * drawn again just because the page around it is.
+ */
 class Formats(private val locale: Locale) {
-    fun number(places: Int): (Double) -> String = { String.format(locale, "%,.${places}f", it) }
+    private val numbers = List(5) { places -> { value: Double -> String.format(locale, "%,.${places}f", value) } }
+    private val gains = List(2) { places ->
+        { gain: Double ->
+            if (gain > 0) ValueScale.decibelsOf(gain).let { (if (it >= 0.05) "+" else "") + numbers[places](if (abs(it) < 0.05) 0.0 else it) } else "−∞"
+        }
+    }
+
+    fun number(places: Int): (Double) -> String = numbers[places]
 
     /** A gain in signed decibels, and −∞ for silence. */
-    fun decibels(places: Int): (Double) -> String = { gain ->
-        if (gain > 0) ValueScale.decibelsOf(gain).let { (if (it >= 0.05) "+" else "") + number(places)(if (abs(it) < 0.05) 0.0 else it) } else "−∞"
-    }
+    fun decibels(places: Int): (Double) -> String = gains[places]
     val whole: (Int) -> String = { String.format(locale, "%,d", it) }
     val date: (Long) -> String = { LocalDate.ofEpochDay(it).format(DateTimeFormatter.ofLocalizedDate(FormatStyle.LONG).withLocale(locale)) }
     val time: (Int) -> String = { String.format(locale, "%02d:%02d", it / 60, it % 60) }

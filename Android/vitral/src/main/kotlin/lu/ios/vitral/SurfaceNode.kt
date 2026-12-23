@@ -8,6 +8,7 @@ import androidx.annotation.RequiresApi
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.ClipOp
@@ -47,10 +48,11 @@ import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
-import lu.ios.vitral.tokens.VitralColors
+import androidx.compose.ui.unit.toSize
 import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.roundToInt
+import lu.ios.vitral.tokens.VitralColors
 
 /** What a surface is part of, which decides how its edge is drawn. */
 internal enum class SurfaceKind {
@@ -105,6 +107,7 @@ internal class SurfaceNode(
     private var layer: GraphicsLayer? = null
     private var lens: Lens? = null
     private var cut: Cut? = null
+    private var lastDrawing = -1
 
     override fun onDetach() {
         layer?.let { requireGraphicsContext().releaseGraphicsLayer(it) }
@@ -153,7 +156,7 @@ internal class SurfaceNode(
             drawOutline(cut.outline, colors.backdrop.copy(alpha = 1f))
             drawOutline(cut.outline, colors.neutralSurface)
         } else if (glass.variant != Glass.Variant.Sheer) {
-            if (scene != null) behind(scene, effects, glass, cut)
+            if (scene != null) behind(scene, effects, glass, cut, colors)
             // Regular glass is milky; clear glass only a breath of it.
             val milk = if (colors.isDark) Color.Black else Color.White
             val strength = if (glass.variant == Glass.Variant.Regular) (if (colors.isDark) 0.30f else 0.42f) else 0.05f
@@ -168,18 +171,29 @@ internal class SurfaceNode(
     }
 
     /** What the scene has behind this, blurred, and bent at the edge where it can be. */
-    private fun DrawScope.behind(scene: GlassSceneState, effects: GlassEffects, glass: Glass, cut: Cut) {
+    private fun DrawScope.behind(scene: GlassSceneState, effects: GlassEffects, glass: Glass, cut: Cut, colors: VitralColors) {
         val offset = origin - scene.origin
+        // Scrolled out of the scene: it'll be drawn again as it comes back, since it follows its place.
+        if (!Rect(offset, size).overlaps(Rect(Offset.Zero, scene.size.toSize()))) return
         val radius = ((if (glass.variant == Glass.Variant.Regular) 18.dp else 5.dp) + extraBlur).toPx()
         val frosted = scene.frosted
         when {
             effects <= GlassEffects.Blurred && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S -> {
-                scene.drawings
-                val source = scene.layer?.takeIf { !it.isReleased } ?: return
+                val drawing = scene.drawings
+                // Drawn again over the same picture (it's the glass that moves): share one blur of it.
+                val isStill = drawing == lastDrawing && extraBlur == 0.dp
+                lastDrawing = drawing
+                val shared = if (isStill) scene.blurred(radius, this, layoutDirection, requireGraphicsContext()) else null
+                val corner = if (effects == GlassEffects.Refracted && kind != SurfaceKind.Plain) cut.corner else null
+                if (shared != null && corner == null) {
+                    clipPath(cut.path) { translate(-offset.x, -offset.y) { drawLayer(shared) } }
+                    return
+                }
+                val source = shared ?: scene.layer?.takeIf { !it.isReleased } ?: return
                 // Room round it, so the blur at the edge has something to take in.
                 val pad = (radius * 2).roundToInt()
                 val target = layer ?: requireGraphicsContext().createGraphicsLayer().also { layer = it }
-                target.renderEffect = lensFor(size, radius, pad, if (effects == GlassEffects.Refracted && kind != SurfaceKind.Plain) cut.corner else null).effect
+                target.renderEffect = lensFor(size, if (shared == null) radius else 0f, pad, corner).effect
                 target.record(IntSize(size.width.roundToInt() + pad * 2, size.height.roundToInt() + pad * 2)) {
                     translate(pad - offset.x, pad - offset.y) { drawLayer(source) }
                 }
@@ -194,6 +208,9 @@ internal class SurfaceNode(
                     filterQuality = FilterQuality.Medium,
                 )
             }
+
+            // Content that can't be blurred here would show through sharp, and nothing on the glass be read.
+            else -> drawOutline(cut.outline, colors.backdrop.copy(alpha = if (extraBlur > 0.dp) 0.75f else 0.92f))
         }
     }
 
@@ -286,12 +303,13 @@ private class Cut(val shape: Shape, val size: Size, val direction: LayoutDirecti
 /** The effect that turns what's behind into what glass shows. */
 @RequiresApi(Build.VERSION_CODES.S)
 private class Lens(val size: Size, val blur: Float, val corner: Float?, pad: Int) {
-    val effect = RenderEffect.createBlurEffect(blur, blur, Shader.TileMode.CLAMP).let { blurred ->
+    /** Blurs, then bends; only bends what's blurred already. */
+    val effect = (if (blur > 0) RenderEffect.createBlurEffect(blur, blur, Shader.TileMode.CLAMP) else null).let { blurred ->
         if (corner != null && Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) bent(blurred, pad.toFloat(), corner) else blurred
-    }.asComposeRenderEffect()
+    }?.asComposeRenderEffect()
 
     @RequiresApi(Build.VERSION_CODES.TIRAMISU)
-    private fun bent(blurred: RenderEffect, pad: Float, corner: Float): RenderEffect {
+    private fun bent(blurred: RenderEffect?, pad: Float, corner: Float): RenderEffect {
         val bevel = min(min(size.width, size.height) * 0.35f, 56f)
         val shader = RuntimeShader(LENS).apply {
             setFloatUniform("size", size.width, size.height)
@@ -300,7 +318,8 @@ private class Lens(val size: Size, val blur: Float, val corner: Float?, pad: Int
             setFloatUniform("bevel", bevel)
             setFloatUniform("bend", bevel * 0.9f)
         }
-        return RenderEffect.createChainEffect(RenderEffect.createRuntimeShaderEffect(shader, "content"), blurred)
+        val bend = RenderEffect.createRuntimeShaderEffect(shader, "content")
+        return if (blurred == null) bend else RenderEffect.createChainEffect(bend, blurred)
     }
 }
 
