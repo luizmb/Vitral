@@ -124,6 +124,9 @@ private data class GlassSourceElement(val state: GlassSceneState) : ModifierNode
 }
 
 private class GlassSourceNode(private var state: GlassSceneState) : Modifier.Node(), DrawModifierNode, GlobalPositionAwareModifierNode {
+    /** Counted here, not read back from the state: a drawing that reads what it writes asks for the next one, for ever. */
+    private var drawings = 0
+
     override fun onAttach() {
         state.layer = requireGraphicsContext().createGraphicsLayer()
     }
@@ -151,6 +154,7 @@ private class GlassSourceNode(private var state: GlassSceneState) : Modifier.Nod
         val layer = state.layer ?: return drawContent()
         layer.record(size.toIntSize()) { this@draw.drawContent() }
         drawLayer(layer)
-        state.drawings = (state.drawings + 1) and 0xFFFF
+        drawings = (drawings + 1) and 0xFFFF
+        state.drawings = drawings
     }
 }
