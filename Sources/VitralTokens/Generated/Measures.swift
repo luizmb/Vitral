@@ -1,5 +1,7 @@
-/// Gaps and padding, in points. Each step roughly doubles, so a layout picks a step rather than a
-/// number.
+// Generated from Tokens/*.json by Scripts/GenerateTokens.swift. Edit the JSON, not this file.
+
+/// Gaps and padding, in points. Each step roughly doubles, so a layout picks a step rather than
+/// a number.
 public enum Space {
     public static let hairline = 2.0
     public static let extraSmall = 4.0
@@ -23,7 +25,7 @@ public enum Radius {
 
 /// Fixed sizes, in points.
 public enum Size {
-    /// The smallest a tappable area should be (Apple's guideline).
+    /// The smallest a tappable area should be (each platform's guideline).
     public static let hitTarget = 44.0
     public static let controlSmall = 32.0
     public static let controlMedium = 40.0
@@ -45,4 +47,13 @@ public enum Size {
     public static let workspaceContent = 400.0
     /// Below this width a workspace shows its panels as sheets.
     public static let workspaceSheets = 600.0
+}
+
+public extension PanelSize {
+    /// A list to pick from, leading.
+    static let sidebar = PanelSize(min: 220.0, ideal: 264.0, max: 380.0)
+    /// Properties of what's picked, trailing.
+    static let inspector = PanelSize(min: 280.0, ideal: 326.0, max: 520.0)
+    /// Output, logs, a console, at the bottom (its height).
+    static let console = PanelSize(min: 120.0, ideal: 220.0, max: 520.0)
 }

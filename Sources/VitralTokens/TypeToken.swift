@@ -27,19 +27,3 @@ public struct TypeToken: Hashable, Sendable {
         TypeToken(style, weight: weight, design: design)
     }
 }
-
-public extension TypeToken {
-    static let title = TypeToken(.title3, weight: .bold)
-    static let body = TypeToken(.body)
-    static let bodyStrong = TypeToken(.body, weight: .semibold)
-    static let control = TypeToken(.body, weight: .semibold)
-    static let controlSmall = TypeToken(.subheadline, weight: .semibold)
-    static let detail = TypeToken(.footnote)
-    static let value = TypeToken(.body, weight: .semibold, design: .monospaced)
-    /// Code, in the system's monospaced face (SF Mono): a block of it, and a smaller size for
-    /// long listings.
-    static let code = TypeToken(.body, design: .monospaced)
-    static let codeSmall = TypeToken(.footnote, design: .monospaced)
-    /// Uppercase section headers.
-    static let sectionLabel = TypeToken(.caption, weight: .semibold)
-}

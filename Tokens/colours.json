@@ -1,0 +1,315 @@
+{
+  "groups": [
+    {
+      "about": "Ink: text and glyphs, strongest to weakest.",
+      "colours": [
+        {
+          "name": "ink",
+          "light": "#16140F",
+          "dark": "#F3F1EC"
+        },
+        {
+          "name": "inkMuted",
+          "light": "#16140F @ 0.55",
+          "dark": "#F3F1EC @ 0.62"
+        },
+        {
+          "name": "inkFaint",
+          "light": "#16140F @ 0.36",
+          "dark": "#F3F1EC @ 0.4"
+        },
+        {
+          "name": "onAccent",
+          "about": "Text and glyphs on an accent fill.",
+          "both": "#FFFFFF"
+        },
+        {
+          "name": "hairline",
+          "about": "Dividers and outlines, a hair's weight.",
+          "light": "#000000 @ 0.1",
+          "dark": "#FFFFFF @ 0.12"
+        },
+        {
+          "name": "outline",
+          "about": "The outline of an unselected selection mark.",
+          "light": "#000000 @ 0.28",
+          "dark": "#FFFFFF @ 0.35"
+        }
+      ]
+    },
+    {
+      "about": "Accent: the one colour that says \"act here\".",
+      "colours": [
+        {
+          "name": "accent",
+          "light": "#0A74F0",
+          "dark": "#3B9BFF"
+        },
+        {
+          "name": "accentTop",
+          "light": "#46A3FF",
+          "dark": "#5FB0FF"
+        },
+        {
+          "name": "accentBottom",
+          "light": "#0A63D8",
+          "dark": "#1F6FD6"
+        },
+        {
+          "name": "accentGlow",
+          "light": "#0A74F0 @ 0.45",
+          "dark": "#2882FF @ 0.55"
+        },
+        {
+          "name": "counterAccent",
+          "about": "The accent's warm opposite, coral: see `AccentToken.counter`.",
+          "light": "#E8602C",
+          "dark": "#FF8F5E"
+        },
+        {
+          "name": "counterAccentTop",
+          "light": "#FF8A57",
+          "dark": "#FFA47C"
+        },
+        {
+          "name": "counterAccentBottom",
+          "light": "#D64E1C",
+          "dark": "#E56A38"
+        },
+        {
+          "name": "counterAccentGlow",
+          "light": "#E8602C @ 0.45",
+          "dark": "#FF7A45 @ 0.55"
+        }
+      ]
+    },
+    {
+      "about": "Feedback.",
+      "colours": [
+        {
+          "name": "warning",
+          "light": "#B8730A",
+          "dark": "#FFB55A"
+        },
+        {
+          "name": "warningSurface",
+          "light": "#F09614 @ 0.13",
+          "dark": "#FF9628 @ 0.12"
+        },
+        {
+          "name": "danger",
+          "light": "#CC3322",
+          "dark": "#FF8A7A"
+        },
+        {
+          "name": "dangerSurface",
+          "light": "#E63C28 @ 0.12",
+          "dark": "#FF503C @ 0.14"
+        },
+        {
+          "name": "success",
+          "light": "#1E8A4C",
+          "dark": "#5FD38D"
+        },
+        {
+          "name": "successSurface",
+          "light": "#28A85E @ 0.12",
+          "dark": "#3CC878 @ 0.14"
+        },
+        {
+          "name": "info",
+          "light": "#0A63D8",
+          "dark": "#6FB4FF"
+        },
+        {
+          "name": "infoSurface",
+          "light": "#0A74F0 @ 0.1",
+          "dark": "#3B9BFF @ 0.14"
+        },
+        {
+          "name": "neutralSurface",
+          "light": "#000000 @ 0.045",
+          "dark": "#FFFFFF @ 0.05"
+        },
+        {
+          "name": "selectedSurface",
+          "about": "A selected row or segment, lifted off the glass.",
+          "light": "#FFFFFF @ 0.92",
+          "dark": "#FFFFFF @ 0.16"
+        },
+        {
+          "name": "veil",
+          "about": "A thin wash of the backdrop colour on clear glass, so text on it stays legible over a busy backdrop without the glass going opaque. At full strength; `GlassToken.veiled(_:)` takes a fraction of it.",
+          "light": "grey 0.97",
+          "dark": "grey 0.08"
+        },
+        {
+          "name": "scrim",
+          "about": "Tints the glass of an `Overlay`, dimming what's underneath.",
+          "light": "#000000 @ 0.18",
+          "dark": "#000000 @ 0.45"
+        }
+      ]
+    },
+    {
+      "about": "Fixed: the same in light and dark, for what is one colour in the world (an amp's black knob, white print on a panel, gold leaf). The `fixed` prefix sets them apart from the semantic colours (ink, surfaces, accent), which follow the appearance; these never do.",
+      "colours": [
+        {
+          "name": "fixedBlack",
+          "both": "#0B0B0C"
+        },
+        {
+          "name": "fixedCharcoal",
+          "both": "#2A2B2E"
+        },
+        {
+          "name": "fixedWhite",
+          "both": "#FAFAF7"
+        },
+        {
+          "name": "fixedCream",
+          "both": "#EFE4CC"
+        },
+        {
+          "name": "fixedGold",
+          "both": "#D9A441"
+        },
+        {
+          "name": "fixedSilver",
+          "both": "#C4C8CE"
+        },
+        {
+          "name": "listRow",
+          "about": "A list row's surface: frosted white by day, a lifted grey at night, the backdrop showing through both.",
+          "light": "#FFFFFF @ 0.72",
+          "dark": "#FFFFFF @ 0.09"
+        },
+        {
+          "name": "backdrop",
+          "about": "What sits under the glass when nothing else does.",
+          "light": "grey 0.965",
+          "dark": "grey 0.09"
+        },
+        {
+          "name": "gridLine",
+          "about": "The graph paper's fine lines and its stronger every-fifth lines.",
+          "light": "#000000 @ 0.05",
+          "dark": "#FFFFFF @ 0.06"
+        },
+        {
+          "name": "gridLineMajor",
+          "light": "#000000 @ 0.09",
+          "dark": "#FFFFFF @ 0.11"
+        }
+      ]
+    },
+    {
+      "about": "Backdrop materials.",
+      "colours": [
+        {
+          "name": "woodBase",
+          "light": "#DDBB92",
+          "dark": "#3A2A1E"
+        },
+        {
+          "name": "woodGrain",
+          "light": "#8B5A2B @ 0.3",
+          "dark": "#C8935F @ 0.22"
+        },
+        {
+          "name": "metalBase",
+          "light": "#CDD0D5",
+          "dark": "#2B2D31"
+        },
+        {
+          "name": "metalStreak",
+          "light": "#FFFFFF @ 0.55",
+          "dark": "#FFFFFF @ 0.07"
+        },
+        {
+          "name": "metalShade",
+          "light": "#000000 @ 0.06",
+          "dark": "#000000 @ 0.35"
+        },
+        {
+          "name": "pictureDim",
+          "about": "Laid over a photographic texture or picture: nothing in light mode, a dimming in dark mode, so the picture sits with the rest of a dark screen.",
+          "light": "#000000 @ 0",
+          "dark": "#000000 @ 0.4"
+        }
+      ]
+    },
+    {
+      "about": "Liquid chrome: a polished, reflective metal.",
+      "colours": [
+        {
+          "name": "chromeHighlight",
+          "light": "#FFFFFF @ 0.95",
+          "dark": "#E8EDF2 @ 0.85"
+        },
+        {
+          "name": "chromeMid",
+          "light": "#B9C0C8",
+          "dark": "#5B636C"
+        },
+        {
+          "name": "chromeShadow",
+          "light": "#6E7782",
+          "dark": "#1B1F24"
+        },
+        {
+          "name": "paperFleck",
+          "light": "#6B5A40 @ 0.22",
+          "dark": "#FFFFFF @ 0.12"
+        }
+      ]
+    },
+    {
+      "about": "Washes: the saturated hues the abstract backdrops (aurora, glow, waves) are painted in.",
+      "colours": [
+        {
+          "name": "washGreen",
+          "light": "#2EBF8A",
+          "dark": "#3DF5A8"
+        },
+        {
+          "name": "washTeal",
+          "light": "#1FA3C7",
+          "dark": "#2FD0E8"
+        },
+        {
+          "name": "washViolet",
+          "light": "#7F5CF0",
+          "dark": "#9B6BFF"
+        },
+        {
+          "name": "washPink",
+          "light": "#EE6FAE",
+          "dark": "#FF5FA8"
+        },
+        {
+          "name": "washAmber",
+          "light": "#F4A63A",
+          "dark": "#FFB347"
+        },
+        {
+          "name": "skyTop",
+          "about": "The sky an aurora hangs in, top and horizon: a blue day in light mode, night in dark mode.",
+          "light": "#3F7FD9",
+          "dark": "#03060E"
+        },
+        {
+          "name": "skyHorizon",
+          "light": "#B4D3F2",
+          "dark": "#0C1424"
+        },
+        {
+          "name": "star",
+          "about": "Stars: none by day.",
+          "light": "#FFFFFF @ 0",
+          "dark": "#FFFFFF @ 0.7"
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,7 @@
-/// The symbols components draw, by role. The raw value is the SF Symbol name, so the UI layer draws
-/// them with the system's symbol images.
+// Generated from Tokens/*.json by Scripts/GenerateTokens.swift. Edit the JSON, not this file.
+
+/// The symbols components draw, by role. The raw value is the SF Symbol name, so the UI layer
+/// draws them with the system's symbol images.
 public enum Glyph: String, CaseIterable, Hashable, Sendable {
     case checkmark = "checkmark"
     case close = "xmark"

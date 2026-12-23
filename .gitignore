@@ -6,3 +6,9 @@ xcuserdata/
 DerivedData/
 Gallery/*.xcodeproj
 Gallery/Config/Local.xcconfig
+
+# Android
+Android/.gradle/
+Android/.kotlin/
+Android/local.properties
+Android/**/build/
