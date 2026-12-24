@@ -193,7 +193,11 @@ public fun Workspace(
         val shown = PanelSide.entries.associateWith { side ->
             animateFloatAsState(if (panels.any { it.first == side && it.second.visible }) 1f else 0f, animationSpec, label = "panel")
         }
-        val sizes = sizesFor(resolved, start, end, bottom, maxWidth, maxHeight)
+        // A docked panel reaches the screen's edge, so what the system keeps there is on top of the panel's own size.
+        val edges = if (resolved == WorkspaceMode.Docked) edgesOf(windowInsets) else emptyMap()
+        val beside = listOf(PanelSide.Start to start, PanelSide.End to end).filter { it.second?.visible == true }
+        val sizes = sizesFor(resolved, start, end, bottom, beside.fold(maxWidth) { width, (side, _) -> width - (edges[side] ?: 0.dp) }, maxHeight)
+        val taken = sizes.mapValues { (side, size) -> size + (edges[side] ?: 0.dp) }
         val behind = rememberGlassSceneState()
         val covered = WindowInsetsSides.Horizontal.let {
             var sides: WindowInsetsSides? = null
@@ -208,7 +212,7 @@ public fun Workspace(
         Box(
             Modifier
                 .fillMaxSize()
-                .besidePanels(resolved, shown, sizes)
+                .besidePanels(resolved, shown, taken)
                 .then(if (covered == null) Modifier else Modifier.consumeWindowInsets(windowInsets.only(covered)))
                 .then(if (resolved == WorkspaceMode.Docked) Modifier else Modifier.glassSource(behind)),
         ) { scope.content() }
@@ -219,7 +223,7 @@ public fun Workspace(
                 if (present || panel.visible) {
                     val body: @Composable () -> Unit = { ProvideContent(VitralTheme.colors.ink, VitralTheme.typography.body) { scope.PanelContent(panel) } }
                     if (resolved == WorkspaceMode.Docked) {
-                        Docked(side, panel, sizes.getValue(side), progress, transition, windowInsets, shown, sizes, body)
+                        Docked(side, panel, sizes.getValue(side), progress, transition, windowInsets, shown, taken, body)
                     } else {
                         ProvideGlassScene(behind) {
                             if (resolved == WorkspaceMode.Floating) {
@@ -263,6 +267,18 @@ private fun sizesFor(mode: WorkspaceMode, start: WorkspacePanel?, end: Workspace
     }
     fun WorkspacePanel?.within(most: Dp) = if (this == null) 0.dp else minOf(limits.clamp(size), most)
     return mapOf(PanelSide.Start to start.within(room), PanelSide.End to end.within(room), PanelSide.Bottom to bottom.within(height * 0.75f))
+}
+
+/** What the system keeps at each side. */
+@Composable
+private fun edgesOf(insets: WindowInsets): Map<PanelSide, Dp> {
+    val system = insets.asPaddingValues()
+    val direction = LocalLayoutDirection.current
+    return mapOf(
+        PanelSide.Start to system.calculateStartPadding(direction),
+        PanelSide.End to system.calculateEndPadding(direction),
+        PanelSide.Bottom to system.calculateBottomPadding(),
+    )
 }
 
 /** The content's place: all of it, less the docked panels as far as they've come in. */
@@ -330,7 +346,7 @@ private fun Docked(
     sizes: Map<PanelSide, Dp>,
     content: @Composable () -> Unit,
 ) {
-    Box(Modifier.zIndex(1f).atSide(side, size, progress, transition, PaddingValues(), shown, sizes, 0.dp)) {
+    Box(Modifier.zIndex(1f).atSide(side, sizes.getValue(side), progress, transition, PaddingValues(), shown, sizes, 0.dp)) {
         Box(Modifier.fillMaxSize().then(SurfaceElement(Finish(glass = VitralTheme.surfaceGlass), RectangleShape, SurfaceKind.Plain, elevated = false)).clipToBounds().windowInsetsPadding(insets.only(sidesOf(side)))) { content() }
         Hairline(Modifier.align(innerEdge(side)), if (side == PanelSide.Bottom) Orientation.Horizontal else Orientation.Vertical)
         ResizeHandle(side, panel, size, Modifier.align(innerEdge(side)))

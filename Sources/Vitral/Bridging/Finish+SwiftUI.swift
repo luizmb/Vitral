@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -193,3 +194,4 @@ struct GelBody<S: InsettableShape>: View {
             .shadow(color: Color(colour, scheme: scheme).mix(with: .black, by: 0.3).opacity(0.45), radius: 3, y: 2)
     }
 }
+#endif

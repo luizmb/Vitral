@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -97,3 +98,4 @@ public struct Composer<Accessory: View>: View {
         .glassSurface(cornerRadius: Radius.sheet)
     }
 }
+#endif

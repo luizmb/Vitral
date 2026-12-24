@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -111,3 +112,4 @@ public struct ToggleSwitch: View {
         .frame(minHeight: Size.hitTarget)
     }
 }
+#endif

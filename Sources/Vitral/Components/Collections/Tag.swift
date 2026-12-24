@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -154,3 +155,4 @@ public extension TagCloud {
         self.init { ForEach(Array(titles.enumerated()), id: \.offset) { Tag($0.element) } }
     }
 }
+#endif

@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -35,3 +36,4 @@ public struct Pill<Content: View>: View {
             .glassCapsule(glass)
     }
 }
+#endif

@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -162,3 +163,4 @@ public struct Page<Content: View>: View {
         .navigationTitle(title)
     }
 }
+#endif

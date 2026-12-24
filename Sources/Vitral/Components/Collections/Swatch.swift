@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -49,3 +50,4 @@ public struct SwatchPlaceholder: View {
             .accessibilityHidden(true)
     }
 }
+#endif

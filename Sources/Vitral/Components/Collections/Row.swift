@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -143,3 +144,4 @@ public extension Row where Leading == EmptyView, Trailing == EmptyView {
         self.init(title, subtitle: subtitle, detail: detail, showsDisclosure: showsDisclosure) { EmptyView() }
     }
 }
+#endif

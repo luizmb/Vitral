@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -50,3 +51,4 @@ public struct ToggleButtonLatched: View {
         }
     }
 }
+#endif

@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -28,3 +29,4 @@ func writingEvents(
         }
     }
 }
+#endif

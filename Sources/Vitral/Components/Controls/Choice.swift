@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -155,3 +156,4 @@ public struct RadioRow<Value: Hashable & Sendable>: View {
         .accessibilityAddTraits(isSelected ? .isSelected : [])
     }
 }
+#endif

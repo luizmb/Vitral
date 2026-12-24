@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -48,3 +49,4 @@ public struct AppearancePicker: View {
         .accessibilityIdentifier(AccessibilityID.picker)
     }
 }
+#endif

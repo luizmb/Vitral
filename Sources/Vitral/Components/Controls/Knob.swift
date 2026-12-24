@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -681,3 +682,4 @@ public struct JogDial: View {
         }
     }
 }
+#endif

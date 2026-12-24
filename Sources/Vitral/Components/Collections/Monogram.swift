@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -32,3 +33,4 @@ public extension SwatchStack {
         self.init(items: names.map { SwatchItem(colourOf($0), label: Initials.of($0)) }, maxShown: maxShown, diameter: diameter)
     }
 }
+#endif

@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -395,3 +396,4 @@ struct BusFloor: View {
         (0 ... Int(size.width / square)).flatMap { column in (0 ... Int(size.height / square)).map { (column, $0) } }
     }
 }
+#endif

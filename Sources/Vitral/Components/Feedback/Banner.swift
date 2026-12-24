@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -90,3 +91,4 @@ public extension Banner where Trailing == EmptyView {
         self.init(style: style, message: message, trailing: EmptyView())
     }
 }
+#endif

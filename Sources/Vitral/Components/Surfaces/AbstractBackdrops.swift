@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -442,3 +443,4 @@ struct Fractal: View {
         [colour.red, colour.green, colour.blue].map { UInt8(min(max($0, 0), 1) * 255) } + [255]
     }
 }
+#endif

@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 #if canImport(UIKit)
@@ -257,3 +258,4 @@ public extension Image {
         self.init("texture-\(texture.rawValue)", bundle: .module)
     }
 }
+#endif

@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -736,3 +737,4 @@ struct ConsoleFader: View {
         .scaleEffect(configuration.isDragging ? 1.04 : 1)
     }
 }
+#endif
