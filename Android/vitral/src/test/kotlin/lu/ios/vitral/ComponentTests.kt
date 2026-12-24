@@ -1,7 +1,10 @@
 package lu.ios.vitral
 
 import androidx.activity.ComponentActivity
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.requiredSize
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.rememberLazyListState
@@ -12,6 +15,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.assertHeightIsAtLeast
@@ -19,7 +23,9 @@ import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.assertIsOff
 import androidx.compose.ui.test.assertIsOn
 import androidx.compose.ui.test.assertIsSelected
+import androidx.compose.ui.test.assertWidthIsEqualTo
 import androidx.compose.ui.test.click
+import androidx.compose.ui.test.getUnclippedBoundsInRoot
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.longClick
 import androidx.compose.ui.test.onAllNodesWithText
@@ -30,8 +36,8 @@ import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performSemanticsAction
 import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.performTouchInput
-import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.width
 import lu.ios.vitral.tokens.PanelSizes
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
@@ -228,5 +234,24 @@ class ComponentTests {
         inspector = true
         compose.waitForIdle()
         assertEquals(listOf(false, true), listOf(sidebar, inspector))
+    }
+
+    @Test
+    fun aDockedPanelKeepsItsWidthBesideACutout() {
+        var cutout by mutableStateOf(0.dp)
+        show {
+            Workspace(
+                "Close",
+                Modifier.requiredSize(1200.dp, 600.dp),
+                mode = WorkspaceMode.Docked,
+                start = WorkspacePanel(true, {}, PanelSizes.Sidebar) { Box(Modifier.fillMaxSize().testTag("panel")) },
+                windowInsets = WindowInsets(left = cutout),
+            ) { Box(Modifier.fillMaxSize().testTag("content")) }
+        }
+        val width = compose.onNodeWithTag("panel").getUnclippedBoundsInRoot().width
+        val content = compose.onNodeWithTag("content").getUnclippedBoundsInRoot().left
+        cutout = 48.dp
+        compose.onNodeWithTag("panel").assertWidthIsEqualTo(width)
+        assertEquals((content + 48.dp).value, compose.onNodeWithTag("content").getUnclippedBoundsInRoot().left.value, 1f)
     }
 }
