@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -95,3 +96,4 @@ public struct Badge: View {
         }
     }
 }
+#endif

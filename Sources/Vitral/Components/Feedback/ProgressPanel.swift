@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -70,3 +71,4 @@ public extension View {
         overlay(item: panel, obscuring: obscuring) { $0 }
     }
 }
+#endif

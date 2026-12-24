@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -252,4 +253,4 @@ struct RowActionButton: View {
         }
     }
 }
-
+#endif

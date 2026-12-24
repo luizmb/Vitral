@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -71,3 +72,4 @@ public struct EdgeFade: View {
         )
     }
 }
+#endif

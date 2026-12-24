@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 #if canImport(UIKit)
@@ -192,4 +193,5 @@ struct NativePageControl: UIViewRepresentable {
         }
     }
 }
+#endif
 #endif

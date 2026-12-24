@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -21,3 +22,4 @@ struct AdaptiveSheet: ViewModifier {
         }
     }
 }
+#endif

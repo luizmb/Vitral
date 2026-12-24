@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -455,3 +456,4 @@ public extension IconPicker where Icon == Badge {
         self.init(selection: selection, options: options, minimumWidth: minimumWidth, icon: badge, title: title)
     }
 }
+#endif

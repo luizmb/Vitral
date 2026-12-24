@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -51,3 +52,4 @@ public struct CodeBlock: View {
         }
     }
 }
+#endif

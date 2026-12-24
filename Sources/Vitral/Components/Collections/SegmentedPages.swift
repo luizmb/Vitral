@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -52,3 +53,4 @@ public struct SegmentedPages<Page: PageKind, Content: View>: View {
         }
     }
 }
+#endif

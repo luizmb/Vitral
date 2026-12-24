@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -89,3 +90,4 @@ public extension Card where Header == EmptyView, Content == EmptyView, Footer ==
         self.init(title: title, subtitle: subtitle, header: EmptyView(), content: EmptyView(), footer: EmptyView())
     }
 }
+#endif

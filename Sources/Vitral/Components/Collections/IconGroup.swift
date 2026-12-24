@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -274,3 +275,4 @@ struct OptionalAccessibility: ViewModifier {
         }
     }
 }
+#endif

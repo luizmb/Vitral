@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -225,3 +226,4 @@ struct DestructiveTint: ViewModifier {
         if isOn { content.foregroundStyle(Color(.danger, scheme: scheme)) } else { content }
     }
 }
+#endif

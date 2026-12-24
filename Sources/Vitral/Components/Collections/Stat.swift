@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -23,3 +24,4 @@ public struct Stat: View {
             .accessibilityLabel(accessibilityLabel)
     }
 }
+#endif

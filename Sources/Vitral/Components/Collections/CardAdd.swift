@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -41,3 +42,4 @@ public struct CardAdd: View {
         .buttonStyle(.plain)
     }
 }
+#endif

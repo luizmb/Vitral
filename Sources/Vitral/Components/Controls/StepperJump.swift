@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -84,3 +85,4 @@ public struct StepperJump: View {
         .accessibilityIdentifier(id)
     }
 }
+#endif

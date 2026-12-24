@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import VitralTokens
 
@@ -132,3 +133,4 @@ struct SheerGlass<S: Shape>: View {
             .allowsHitTesting(false)
     }
 }
+#endif
